@@ -32,8 +32,15 @@
 |||
 
 
+1.1 Identify client's objective 
+Step 1 : Prepare a list of design objectives 
 
-
+|Sl.No|Objectives|
+|-----|----------|
+|01|Cost effective |
+|02|User-friendly|
+|03|Performance|
+|04|Quality|
 
 
 
