@@ -38,7 +38,7 @@
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|objectives|Cost effective|User-Friendly|Performance|Quality   |Total Score|
+|Objectives|Cost effective|User-Friendly|Performance|Quality   |Total Score|
 |----------|--------------|-------------|-----------|----------|-----------|
 |Cost effective|***|0|0|0|0|
 |User-Friendly|1|***|0|0|1|
