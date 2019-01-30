@@ -6,11 +6,11 @@
 
 |Questions such as|This question helps the designer to establish client's objectives|
 |-----------------|-----------------------------------------------------------------|
-|1.||
-|2.||
-|3.||
-|4.||
-|5.||
+|1.|How much the prototype costs?|
+|2.|For what purpose it can be used?|
+|3.|How efficient is the prototype?|
+|4.|To what shapes the bar can be bent?|
+|5.|How can the prototype be started?|
 |6.||
 |7.||
 |8.||
@@ -40,13 +40,13 @@ Step 1 : Prepare a list of design objectives
 |01|Cost effective |
 |02|User-friendly|
 |03|Performance|
-|04|Quality|
+|04|Quality of materials used|
 
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|Objectives|Cost effective|User-Friendly|Performance|Quality   |Total Score|
-|----------|--------------|-------------|-----------|----------|-----------|
+|Objectives|Cost effective|User-Friendly|Performance|Quality of materials|Total Score|
+|----------|--------------|-------------|-----------|--------------------|-----------|
 |Cost effective|***|0|0|0|0|
 |User-Friendly|1|***|0|0|1|
 |Performance|1|1|***|1|3|
