@@ -4,8 +4,8 @@
 
 3.Users:
 
-|Questions such as|This question help|
-|-----------------|------------------|
+|Questions such as|This question helps the designer to establish client's objectives|
+|-----------------|-----------------------------------------------------------------|
 |1.||
 |2.||
 |3.||
@@ -16,3 +16,12 @@
 |8.||
 |9.||
 |10.||
+
+|Qustions such as|This question helps the designer to identify constraints|
+|----------------|--------------------------------------------------------|
+|1.||
+|2.||
+|3.||
+|4.||
+|||
+|||
