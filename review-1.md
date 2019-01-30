@@ -32,14 +32,15 @@
 |||
 
 
-1.1 Identify client's objectives 
 
-Step 1:Prepare a list of design objectives 
 
-|Sl.No.|Objectives|
-|------|----------|
-|1.|Cost effective|
-|2.|Quality|
-|3.|User friendly|
-|4.|Performance|
 
+
+
+## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
+|objectives|Cost effective|User-Friendly|Performance|Quality   |Total Score|
+|----------|--------------|-------------|-----------|----------|-----------|
+|Cost effective|***|0|0|0|0|
+|User-Friendly|1|***|0|0|1|
+|Performance|1|1|***|1|3|
+|Quality|1|1|0|***|2|
