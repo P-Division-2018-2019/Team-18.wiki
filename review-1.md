@@ -17,7 +17,7 @@
 |9.||
 |10.||
 
-|Qustions such as|This question helps the designer to identify constraints|
+|Questions such as|This question helps the designer to identify constraints|
 |----------------|--------------------------------------------------------|
 |1.||
 |2.||
@@ -25,3 +25,10 @@
 |4.||
 |||
 |||
+
+|Questions such as|This question helps the designer to establish functions|
+|-----------------|-------------------------------------------------------|
+|||
+|||
+
+
