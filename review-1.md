@@ -79,6 +79,8 @@ Link: https://youtu.be/HPQbKTJPsU4
 |------|---------------------------------|
 ||What should be the size of the prototype.?|
 |Ans| The size could be made of 1 cubic metre(1m*1m*1m)|
+|| What should be the thickness of the wire u wanted it to be bent.?|
+|Ans|
 
 |1.|what is your budget for the prototype?|
 |2.|How many bars do you need to be bent in 1 minute?|
@@ -90,6 +92,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Sl.no.|Questions to establish functions|
 |------|--------------------------------|
 ||How do u want the user to choose the wire to be bent in a desired shape?|
+|Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
 |1.|Do yo want to aligns and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
