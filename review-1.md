@@ -67,7 +67,8 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| Yes, we need it to be portable.|
 ||How many shapes do u want that prototype to bend the wires?|
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
-
+||Any safety measures to be taken?|
+|Ans|Yes, the prototype should not have sharp edges and it should be non-toxic|
 |1.|For what all purposes do you need this prototype?|
 |2.|When do you need the prototype?|
 |3.|Do you want it to be portable?|
@@ -95,6 +96,8 @@ Link: https://youtu.be/HPQbKTJPsU4
 ||How do u want the user to choose the wire to be bent in a desired shape?|
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
 ||Do you want to store the bent pieces of wire after its completion|
+|| Do you want the machine to cut the wires automatically?|
+|Ans| No, it can't cut the wire automatically.|
 |1.|Do yo want to aligns and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
