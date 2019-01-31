@@ -5,10 +5,11 @@
 3.Users: Civil workers.
 
 ##  GATHERING PERTINENT INFORMATION
-### BAR BENDING MACHINE
+### BAR BENDING MACHINE 
 
-      Bar bending machine is the most innovative stirrup machine to process bars completely automatically,guaranteeing maximum flexibility, productivity and quality of the finished product.    
-      Bar bending machine uses the full length of the bar without generating additional scrap. 
+Bar bending machine is the most innovative stirrup machine to process bars completely automatically,guaranteeing maximum flexibility, productivity and quality of the finished product.
+    
+Bar bending machine uses the full length of the bar without generating additional scrap. 
 Bar bending machine ensures bending and straightening of bars of very small or large dimensions, bars with one or more bends on one end, circles and spirals are realized automatically. The fully automatic process allows to reduce industrial costs for the workers working under the bending process and even the use of fewer machines and operators.      
 
 
