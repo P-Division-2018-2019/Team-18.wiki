@@ -63,7 +63,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |------|------------------------------------------|
 ||When do u need this prototype to be built?|
 |Ans.| The prototype should be built in 11 weeks|
-|| Do u want the machine tk be portable?|
+|| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 ||How many shapes do u want that prototype to bend the wires?|
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
@@ -81,7 +81,8 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| The size could be made of 1 cubic metre(1m*1m*1m)|
 || What should be the thickness of the wire u wanted it to be bent.?|
 |Ans|
-
+||Which kind of power source is used for the process?|
+|Ans|Alternatining current could be used as a power source.|
 |1.|what is your budget for the prototype?|
 |2.|How many bars do you need to be bent in 1 minute?|
 |3.|How fast do you need the machine to bend the wire?|
@@ -93,6 +94,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |------|--------------------------------|
 ||How do u want the user to choose the wire to be bent in a desired shape?|
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
+||Do you want to store the bent pieces of wire after its completion|
 |1.|Do yo want to aligns and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
