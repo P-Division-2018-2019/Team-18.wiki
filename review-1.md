@@ -20,10 +20,10 @@
 
 |Questions such as|This question helps the designer to identify constraints|
 |----------------|--------------------------------------------------------|
-|1.||
-|2.||
+|1.|The materials used should be of the first graded materials.|
+|2.|the size of the prototype should be  |
 |3.||
-|4.|How much time the prototype takes to bend a 1 length bar?|
+|4.|How much time the prototype takes to bend 1 length bar?|
 |||
 |||
 
@@ -33,7 +33,7 @@
 |||
 
 
-1.1 the proIdentify client's objective 
+1.1 Identify client's objective 
 Step 1 : Prepare a list of design objectives 
 
 |Sl.No|Objectives|
@@ -48,10 +48,17 @@ Step 1 : Prepare a list of design objectives
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
 |Objectives|Cost effective|User-Friendly|Performance|Quality of materials|Total Score|
 |----------|--------------|-------------|-----------|--------------------|-----------|
-|Cost effective|***|0|0|1|1|
+|Cost effective|***|0|0|0|0|
 |User-Friendly|1|***|0|1|2|
 |Performance|1|1|***|1|3|
-|Quality of materials||0|0|***|0|
+|Quality of materials|1|0|0|***|1|
+
+1.3 Identify constraints 
+1. The prototype should be able to consume low power from the source.
+
+2. There should no complexions in using it.
+
+3. The materials used should be of the first graded materials.
 
 ## 1.3 Establish Functions
 1.Bending bars into desired design with respect to different needs.
