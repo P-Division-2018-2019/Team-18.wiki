@@ -12,7 +12,8 @@ Bar bending machine ensures bending and straightening of bars of very small or l
 
 
 ### Working of Bar bending machine
-
+![](https://www.satoshinakamotoblog.com/wp-content/uploads/2018/10/1539586577_DIY-Wire-Bender-Gets-Wires-All-Bent-Into-Shape.jpg)
+          
 Here's the working principle of this 3D wire bending machine. So first, the wire goes through a series rollers, or straighteners. Using a stepper motor the wire is precisely fed to the wire bending mechanism which also uses a stepper motor as well as a small servo for the bending process. There's also another stepper motor, called the Z-axis, which actually enables the machine to create three dimensional form.The brain of the machine is an Arduino board which along with the other electronics components is attached on a custom designed PCB.
 Bar bender machine can bend coiled rebar into different forms, for example, five-pointed star, triangle, quadrangle, pentagram, ring and many other polygons.
 
