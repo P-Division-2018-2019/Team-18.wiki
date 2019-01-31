@@ -10,7 +10,8 @@
 Bar bending machine is the most innovative stirrup machine to process bars completely automatically,guaranteeing maximum flexibility, productivity and quality of the finished product.
     
 Bar bending machine uses the full length of the bar without generating additional scrap. 
-Bar bending machine ensures bending and straightening of bars of very small or large dimensions, bars with one or more bends on one end, circles and spirals are realized automatically. The fully automatic process allows to reduce industrial costs for the workers working under the bending process and even the use of fewer machines and operators.      
+Bar bending machine ensures bending and straightening of bars of very small or large dimensions, bars with one or more bends on one end, circles and spirals are realized automatically.
+The fully automatic process allows to reduce industrial costs for the workers working under the bending process and even the use of fewer machines and operators.      
 
 
 ### Working of Bar bending machine
@@ -55,8 +56,18 @@ They can bend TMT bars into different angles between 0°and 180°according to di
 
 ![](https://ellsenbendingmachine.com/wp-content/uploads/2016/03/GW40D-1-1.jpg)
 
+Link: https://youtu.be/HPQbKTJPsU4
+
+
 |Sl.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
+||When do u need this prototype to be built?|
+|Ans.| The prototype should be built in 11 weeks|
+|| Do u want the machine tk be portable?|
+|Ans| Yes, we need it to be portable.|
+||How many shapes do u want that prototype to bend the wires?|
+|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
+
 |1.|For what all purposes do you need this prototype?|
 |2.|When do you need the prototype?|
 |3.|Do you want it to be portable?|
@@ -66,6 +77,9 @@ They can bend TMT bars into different angles between 0°and 180°according to di
 
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
+||What should be the size of the prototype.?|
+|Ans| The size could be made of 1 cubic metre(1m*1m*1m)|
+
 |1.|what is your budget for the prototype?|
 |2.|How many bars do you need to be bent in 1 minute?|
 |3.|How fast do you need the machine to bend the wire?|
@@ -75,7 +89,8 @@ They can bend TMT bars into different angles between 0°and 180°according to di
 
 |Sl.no.|Questions to establish functions|
 |------|--------------------------------|
-|1.|Do yo want to align and store the bent pieces of bar in container?|
+||How do u want the user to choose the wire to be bent in a desired shape?|
+|1.|Do yo want to aligns and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
 |4.|Do you want any indication for the completion of process with a buzzer or a beep?|
