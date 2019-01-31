@@ -2,7 +2,7 @@
 
 2.Clients: Exploration faculty.
 
-3.Users:
+3.Users:Civil workers.
 
 |Questions such as|This question helps the designer to establish client's objectives|
 |-----------------|-----------------------------------------------------------------|
