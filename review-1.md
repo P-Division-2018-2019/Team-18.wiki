@@ -10,11 +10,13 @@
 |2.|When do you need the prototype?|
 |3.|Do you want it to be portable?|
 |4.|How reliable should be your machine?|
+|5.|What kind of other features you need in the prototype?|
+|6.|What quality of material should be used to design the prototype?|
 
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
 |1.|what is your budget for the prototype?|
-|2.|how many bars should be bent in 1 minute?|
+|2.|How many bars should be bent in 1 minute?|
 |3.|How fast do you need the machine to bend the wire?|
 |4.|what could be the maximum thickness of wire which can be bent by the machine?|
 |5.|what could be the minimum thickness of wire which can be bent by the machine?|
@@ -25,6 +27,7 @@
 |1.|Do yo want to align and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
+|4.|Do you want any indication after the completion of process?|
 
 
 
@@ -66,16 +69,14 @@ Step 1 : Prepare a list of design objectives
 ## 1.3 Establish Functions
 1.Bending bars into desired design with respect to different needs.
 
-2.It should be controlled by the remote access or by a program.
+2.Automatic multi-directional setup to ensure designing in multiple ways.
 
-3.Automatic multi-directional setup to ensure designing in multiple ways.
- 
-4.Analyses the design after bending is completed.
+3.Indication of sound after the completion of the process.
 
-5.Indication of sound after the completion of the process.
+4.Aligning the pieces of bar after bending of wire.
 
 ## Problem definiton version1.3
-"Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions.
+"Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
 
 
 
