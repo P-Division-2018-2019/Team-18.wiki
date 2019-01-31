@@ -4,7 +4,7 @@
 
 3.Users: Civil workers.
 
-## PERTINIENT INFORMATION
+##  GATHERING PERTINENT INFORMATION
 ### BAR BENDING MACHINE
 
 Bar bending machine is the most innovative stirrup machine to process bars completely automatically,guaranteeing maximum flexibility, productivity and quality of the finished product.bar bending machine uses the full length of the bar without generating additional scrap. 
@@ -14,7 +14,14 @@ Bar bending machine ensures bending and straightening of bars of very small or l
 Working of Bar bending machine
                Here's the working principle of this 3D wire bending machine. So first, the wire goes through a series rollers, or straighteners. Using a stepper motor the wire is precisely fed to the wire bending mechanism which also uses a stepper motor as well as a small servo for the bending process. There's also another stepper motor, called the Z-axis, which actually enables the machine to create three dimensional form.The brain of the machine is an Arduino board which along with the other electronics components is attached on a custom designed PCB.
 Bar bender machine can bend coiled rebar into different forms, for example, five-pointed star, triangle, quadrangle, pentagram, ring and many other polygons.
- 
+
+|Parts used|Mechanical parts|Electrical parts|
+|----------|----------------|----------------|
+|1.|Plywood|Arduino Mini pro|
+|2.|3-d printed parts like gears and clamps|LM7805 motor driver|
+|3.|copper tube|capacitors|
+|4.|Bearings|Nema17(stepper motor)|
+|5.|Nuts and bolts|Nema23(stepper motor)|
 
 Features of BAR BENDING MACHINE
 
