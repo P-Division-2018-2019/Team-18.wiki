@@ -28,8 +28,7 @@
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
 |4.|Do you want any indication for the completion of process with a buzzer or a beep?|
-|5.|
-
+|5.|Do you also want the machine to cut the bars?|
 
 
 ##  1.1 Identify client's objective
@@ -53,9 +52,9 @@ Step 1 : Prepare a list of design objectives
 |Performance|1|1|***|1|3|
 |Quality of materials|1|0|0|***|1|
 
-#  Problem definition version 1.1
+##  Problem definition version 1.1
 
-## "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
+ "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
 
 ## 1.3 Identify constraints
  
@@ -67,23 +66,25 @@ Step 1 : Prepare a list of design objectives
 
 4. The cost of the prototype should not exceed Rs.4000.
 
-# Problem definition version 1.2
+## Problem definition version 1.2
 
-## "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions".
+ "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions".
 
-# 1.3 Establish Functions
+## 1.3 Establish Functions
 
 1.Bending bars into desired design with respect to different needs.
 
-2.Automatic multi-directional setup to ensure designing in multiple ways.
+2.Multi-directional setup to ensure designing in multiple ways.
 
 3.Indication of sound after the completion of the process.
 
 4.Aligning the pieces of bar after bending of wire.
 
-# Problem definiton version 1.3
+5.Cutting the bar 
 
-## "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
+## Problem definition version 1.3
+
+ "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials and along with bending it should cut the bars.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
 
 
 
