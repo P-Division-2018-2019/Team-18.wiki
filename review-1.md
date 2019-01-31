@@ -6,30 +6,26 @@
 
 |Sl.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
-|1.|For what all purpose it can be used?|
-|2.|How efficient is the prototype?|
-|3.|To what shapes the bar can be bent?|
-|4.|Is the prototype build with first graded materials?|
-|5.|how reliable is this prototype?|
-|6.|what is the time taken to bend a bar?|
-|7.|How reliable is our machine?|
+|1.|For what all purposes do you need this prototype?|
+|2.|When do you need the prototype?|
+|3.|Do you want it to be portable?|
+|4.|How reliable should be your machine?|
 
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
-|1.|what could be the cost of prototype?|
-|2.|how many bars can be bent in 1 minute?|
-|3.|What are the materials used to build this prototype?|
-|4.|whether the materials used are of the first graded materials?|
-|5.|How much time the prototype takes to bend 1 length bar?|
-|6.|what could be the maximum thickness of wire which can be bent by the machine?|
+|1.|what is your budget for the prototype?|
+|2.|how many bars should be bent in 1 minute?|
+|3.|How fast do you need the machine to bend the wire?|
+|4.|what could be the maximum thickness of wire which can be bent by the machine?|
+|5.|what could be the minimum thickness of wire which can be bent by the machine?|
 
 
 |Sl.no.|Questions to establish functions|
 |------|--------------------------------|
-|1.|How can the prototype be started?|
-|2.|whether the prototype can be controlled by remote access or program?|
-|3.|Is there any back-up mechanism to hold on the process?|
-|4.|What kind of power supply is required to initiate the machine?|
+|1.|Do yo want to align and store the bent pieces of bar in container?|
+|2.|Do you want the prototype to adjust the size of bar before inserting it?|
+|3.|Do you want any back-up mechanism to hold on the process?|
+
 
 
 1.1 Identify client's objective 
