@@ -15,7 +15,8 @@
 |7.|Is the prototype build with first graded materials?|
 |8.|Does the machine worth the cost?|
 |9.|how reliable is this prototype?|
-|10.||
+|10.|what is the time taken to bend a bar?|
+|11.|how many bars can be bent in 1 minute?|
 
 |Questions such as|This question helps the designer to identify constraints|
 |----------------|--------------------------------------------------------|
@@ -32,7 +33,7 @@
 |||
 
 
-1.1 Identify client's objective 
+1.1 the proIdentify client's objective 
 Step 1 : Prepare a list of design objectives 
 
 |Sl.No|Objectives|
@@ -50,20 +51,16 @@ Step 1 : Prepare a list of design objectives
 |Cost effective|***|0|0|1|1|
 |User-Friendly|1|***|0|1|2|
 |Performance|1|1|***|1|3|
-|Quality of materials|0|0|0|***|0|
+|Quality of materials||0|0|***|0|
 
 ## 1.3 Establish Functions
-1.Bending bars into desired design according to different needs.
- 
-2.Can be used to straighten bars.
+1.Bending bars into desired design with respect to different needs.
 
-3.Automatic multidirectional setup to ensure designing in multiple ways.
+2.It should be controlled by the remote access or by a program.
+
+3.Automatic multi-directional setup to ensure designing in multiple ways.
  
 4.Analyses the design after bending is completed.
-
-5.Completes the process well with the given time.
-
-6.Precision of the design is well maintained.
 
 7.Operation is one handed.
 
