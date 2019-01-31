@@ -16,7 +16,7 @@
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
 |1.|what is your budget for the prototype?|
-|2.|How many bars should be bent in 1 minute?|
+|2.|How many bars do you need to be bent in 1 minute?|
 |3.|How fast do you need the machine to bend the wire?|
 |4.|what could be the maximum thickness of wire which can be bent by the machine?|
 |5.|what could be the minimum thickness of wire which can be bent by the machine?|
@@ -27,12 +27,14 @@
 |1.|Do yo want to align and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
-|4.|Do you want any indication after the completion of process?|
+|4.|Do you want any indication for the completion of process with a buzzer or a beep?|
+|5.|
 
 
 
-1.1 Identify client's objective 
-Step 1 : Prepare a list of design objectives 
+##  1.1 Identify client's objective
+ 
+Step 1 : Prepare a list of design objectives
 
 |Sl.No|Objectives|
 |-----|----------|
@@ -51,10 +53,12 @@ Step 1 : Prepare a list of design objectives
 |Performance|1|1|***|1|3|
 |Quality of materials|1|0|0|***|1|
 
-## Problem definition version1.1
-"Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
+#  Problem definition version 1.1
 
-1.3 Identify constraints 
+## "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
+
+## 1.3 Identify constraints
+ 
 1. The prototype should be able to consume low power from the source.
 
 2. There should no complexions in using it.
@@ -63,10 +67,12 @@ Step 1 : Prepare a list of design objectives
 
 4. The cost of the prototype should not exceed Rs.4000.
 
-## Problem definition version1.2
-"Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions".
+# Problem definition version 1.2
 
-## 1.3 Establish Functions
+## "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions".
+
+# 1.3 Establish Functions
+
 1.Bending bars into desired design with respect to different needs.
 
 2.Automatic multi-directional setup to ensure designing in multiple ways.
@@ -75,8 +81,9 @@ Step 1 : Prepare a list of design objectives
 
 4.Aligning the pieces of bar after bending of wire.
 
-## Problem definiton version1.3
-"Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
+# Problem definiton version 1.3
+
+## "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
 
 
 
