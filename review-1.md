@@ -11,8 +11,8 @@
 |3.|How efficient is the prototype?|
 |4.|To what shapes the bar can be bent?|
 |5.|How can the prototype be started?|
-|6.||
-|7.||
+|6.|What are the materials used to build this prototype?|
+|7.|Is the prototype build with first graded materials?|
 |8.||
 |9.||
 |10.||
