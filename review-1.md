@@ -11,9 +11,9 @@
 |3.|How efficient is the prototype?|
 |4.|To what shapes the bar can be bent?|
 |5.||
-|6.|What are the materials used to build this prototype?|
+|6.||
 |7.|Is the prototype build with first graded materials?|
-|8.|Does the machine worth the cost?|
+|8.||
 |9.|how reliable is this prototype?|
 |10.|what is the time taken to bend a bar?|
 |11.|How reliable is our machine?|
@@ -22,15 +22,18 @@
 |----------------|--------------------------------------------------------|
 |1.|what could be the cost of prototype?|
 |2.|how many bars can be bent in 1 minute?|
-|3.|whether the materials used are of the first graded materials?|
-|4.|How much time the prototype takes to bend 1 length bar?|
-|5.|what could be the maximum thickness of wire which can be bent by the machine?|
-|||
+|3.|What are the materials used to build this prototype?|
+|4.|whether the materials used are of the first graded materials?|
+|5.|How much time the prototype takes to bend 1 length bar?|
+|6.|what could be the maximum thickness of wire which can be bent by the machine?|
+
 
 |Questions such as|This question helps the designer to establish functions|
 |-----------------|-------------------------------------------------------|
 |1.|How can the prototype be started?|
 |2.|whether the prototype can be controlled by remote access or program?|
+|3.|Is there any back-up mechanism to hold on the process?|
+|4.|What kind of power supply is required to initiate the machine?|
 
 
 1.1 Identify client's objective 
