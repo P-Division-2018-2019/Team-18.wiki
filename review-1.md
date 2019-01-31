@@ -11,7 +11,7 @@
 |3.|Do you want it to be portable?|
 |4.|How reliable should be your machine?|
 |5.|What kind of other features you need in the prototype?|
-|6.|What quality of material should be used to design the prototype?|
+|6.|What quality of material do you need to design the prototype?|
 
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
