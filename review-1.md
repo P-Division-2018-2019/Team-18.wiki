@@ -84,7 +84,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials and along with bending it should cut the bars.It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
+ "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
 
 
 
