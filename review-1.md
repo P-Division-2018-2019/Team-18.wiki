@@ -51,3 +51,20 @@ Step 1 : Prepare a list of design objectives
 |User-Friendly|1|***|0|1|2|
 |Performance|1|1|***|1|3|
 |Quality of materials|0|0|0|***|0|
+
+## 1.3 Establish Functions
+1.Bending bars into desired design according to different needs.
+ 
+2.Can be used to straighten bars.
+
+3.Automatic multidirectional setup to ensure designing in multiple ways.
+ 
+4.Analyses the design after bending is completed.
+
+5.Completes the process well with the given time.
+
+6.Precision of the design is well maintained.
+
+7.Operation is one handed.
+
+
