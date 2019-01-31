@@ -43,6 +43,11 @@ Features of BAR BENDING MACHINE
 
 8. Easy to maintain.
 
+### Widely used different types of bar bending machines:
+1.**JAYMAC** : JAYMAC Bar Bending Machine is a semi automatic, durable fast and cost effective machine, used for bending reinforcement bars and various forms of round bars.This machine effectively increases the production capacity of steel yard, minimizing the use of manual labor. Rebar Bending Machines are sternly designed to reduce the role of manpower as well as maintain low cost of production for clients.Rebar benders are manufactured in large batches, under tight quality controlled environment and are thoroughly tested before shipping them across the globe.
+This machine is available in different models, for rebars with maximum diameter up to 28mm (Single phase/ 3 phase), 36mm, 42mm, 52mm and 55mm and can be customized as per to  customer's requirement.
+![](http://www.jaypee.in/products/bar-bending/b52.jpg)
+
 |Sl.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
 |1.|For what all purposes do you need this prototype?|
