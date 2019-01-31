@@ -13,8 +13,8 @@
 |5.|How can the prototype be started?|
 |6.|What are the materials used to build this prototype?|
 |7.|Is the prototype build with first graded materials?|
-|8.||
-|9.||
+|8.|Does the machine worth the cost?|
+|9.|how reliable is this prototype?|
 |10.||
 
 |Questions such as|This question helps the designer to identify constraints|
