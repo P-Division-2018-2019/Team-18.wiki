@@ -7,7 +7,7 @@
 |Questions such as|This question helps the designer to establish client's objectives|
 |-----------------|-----------------------------------------------------------------|
 |1.|How much the prototype costs?|
-|2.|For what purpose it can be used?|
+|2.|For what all purpose it can be used?|
 |3.|How efficient is the prototype?|
 |4.|To what shapes the bar can be bent?|
 |5.|How can the prototype be started?|
