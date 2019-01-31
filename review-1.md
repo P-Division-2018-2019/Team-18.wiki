@@ -40,14 +40,14 @@ Step 1 : Prepare a list of design objectives
 |01|Cost effective |
 |02|User-friendly|
 |03|Performance|
-|04|Quality of materials used|
+|04|Quality of materials|
 
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
 |Objectives|Cost effective|User-Friendly|Performance|Quality of materials|Total Score|
 |----------|--------------|-------------|-----------|--------------------|-----------|
-|Cost effective|***|0|0|0|0|
-|User-Friendly|1|***|0|0|1|
+|Cost effective|***|0|0|1|1|
+|User-Friendly|1|***|0|1|2|
 |Performance|1|1|***|1|3|
-|Quality|1|1|0|***|2|
+|Quality of materials|0|0|0|***|0|
