@@ -62,41 +62,38 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Q.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
 |1.|When do u need this prototype to be built?|
-|Ans| The prototype should be built in 11 weeks|
+|Ans| The prototype should be built in 11 weeks.|
 |2.| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 |3.|How many shapes do u want that prototype to bend the wires?|
-|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
+|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(6sq.cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
 |4.|Any safety measures to be taken?|
-|Ans|Yes, the prototype should not have sharp edges and it should be non-toxic|
+|Ans|Yes, the prototype should not have sharp edges and it should be non-toxic.|
 |5.|For what all purposes do you need this prototype?|
-|Ans|For bending the bars and for straightening the bars|
-|6|How reliable should be your machine?|
-|Ans||
+|Ans|For bending the bars and for straightening the bars.|
 |5.|What kind of other features you need in the prototype?|
-||What quality of material do you need to design the prototype?|
-|Ans|
 
 |Q.no.|Questions to identify constraints|
 |------|---------------------------------|
 |1.|What should be the size of the prototype.?|
-|Ans| The size could be made of 1 cubic metre(1m*1m*1m)|
+|Ans| The size could be made of 1 cubic metre(1m×1m×1m)|
 |2.| What should be the thickness of the wire u wanted it to be bent.?|
-|Ans|
+|Ans| Minimum - 3mm , Maximum-5mm.| 
 |3.|Which kind of power source is used for the process?|
 |Ans|Alternatining current could be used as a power source.|
-|1.|what is your budget for the prototype?|
-|2.|How many bars do you need to be bent in 1 minute?|
-|3.|How fast do you need the machine to bend the wire?|
-|4.|what could be the maximum thickness of wire which can be bent by the machine?|
-|5.|what could be the minimum thickness of wire which can be bent by the machine?|
-
+|4.|What is your budget for the prototype?|
+|Ans| Budget is upto Rs.3000 to Rs.4000|
+|5.|How many bars do you need to be bent in 1 minute?|
+|Ans| It should be able to bend minimum 2 bars per minute.|
 
 |Q.no.|Questions to establish functions|
 |------|--------------------------------|
 |1.|How do u want the user to choose the wire to be bent in a desired shape?|
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
 |2.|Do you want to store the bent pieces of wire after its completion|
+|Ans|
+|3.|Do u want to store the wires. If then how?|
+|Ans| Yes, it should stores the wires in the form of bundles.|
 |3.| Do you want the machine to cut the wires automatically?|
 |Ans| No, it can't cut the wire automatically.|
 |1.|Do yo want to align  and store the bent pieces of bar in container?|
