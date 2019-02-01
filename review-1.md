@@ -1,4 +1,4 @@
-1.Designers: Keshav,mani,anand,darshan.
+1.Designers: Keshav,Mani,Anand,Darshan.
 
 2.Clients: Exploration faculty.
 
