@@ -104,10 +104,10 @@ Step 1 : Prepare a list of design objectives
 
 |Sl.No|Objectives|
 |-----|----------|
-|01|Productivity |
-|02|User-friendly|
-|03|Performance|
-|04|Quality of materials|
+|01|The prototype should be portable to use. |
+|02|It should be safe with no sharp edges and non-toxic materials.|
+|03|It should be able to bend into 3 to 4 shapes.|
+|04|It should be build using first graded materials.|
 
 
 
@@ -142,7 +142,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.2
 
- "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials. The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions".
+ "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials.The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,square].It should take the input from the user by a button and to indicate with a buzzer after the completion of process. ".
 
 ## 1.3 Establish Functions
 
@@ -150,15 +150,15 @@ Step 1 : Prepare a list of design objectives
 
 2.Multi-directional setup to ensure designing in multiple ways.
 
-3.Indication of sound after the completion of the process.
+3.Indication of sound after the completion of the process using a buzzer.
 
-4.Aligning the pieces of bar after bending of wire.
+4.Storing the wires in the form of bundles.
 
-5.Cutting the bar 
+5.To take the input from the user by a button.
 
 ## Problem definition version 1.3
 
- "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
+ "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,square].It should take the input from the user by a button and to indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions and the prototype to be completed in 11 weeks."
 
 
 
