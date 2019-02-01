@@ -66,10 +66,9 @@ Link: https://youtu.be/HPQbKTJPsU4
 |2.| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 |3.|How many shapes do u want that prototype to bend the wires?|
-|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(6sq.cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
+|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(5cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
 |4.|Any safety measures to be taken?|
 |Ans|Yes, the prototype should not have sharp edges and it should be non-toxic.|
-
 |5.|What kind of other features you need in the prototype?|
 
 |Q.no.|Questions to identify constraints|
@@ -89,20 +88,16 @@ Link: https://youtu.be/HPQbKTJPsU4
 |------|--------------------------------|
 |1.|How do u want the user to choose the wire to be bent in a desired shape?|
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
-|2.|Do you want to store the bent pieces of wire after its completion|
-|Ans|
-|3.|Do u want to store the wires. If then how?|
-|Ans| Yes, it should stores the wires in the form of bundles.|
+|2.|Do u want to store the wires. If then how?|
+|Ans| Yes, it should store the wires in the form of bundles.|
 |3.| Do you want the machine to cut the wires automatically?|
 |Ans| No, it can't cut the wire automatically.|
 |4.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars.|
-|1.|Do yo want to align  and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
-|3.|Do you want any back-up mechanism to hold on the process?|
-|4.|Do you want any indication for the completion of process with a buzzer or a beep?|
-|Ans|Yes, it needs to give an indication|
-|5.|Do you also want the machine to cut the bars?|
+|3.|Do you want any indication for the completion of process with a buzzer or a beep?|
+|Ans|Yes, it needs to give an indication with buzzer.|
+|4.|Do you also want the machine to cut the bars?|
 |Ans|No. We dont need it to cut the bars.|
 
 
