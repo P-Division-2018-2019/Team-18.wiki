@@ -142,7 +142,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.2
 
- "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials.The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,square].It should take the input from the user by a button and to indicate with a buzzer after the completion of process. ".
+ "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials.The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,rectangle].The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions and the prototype to be completed in 11 weeks."
 
 ## 1.3 Establish Functions
 
