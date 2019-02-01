@@ -72,12 +72,12 @@ Link: https://youtu.be/HPQbKTJPsU4
 |5.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars.|
 |5.|What kind of other features you need in the prototype?|
-
+|Nothing other than the features mentioned above
 |Q.no.|Questions to identify constraints|
 |------|---------------------------------|
 |1.|What should be the size of the prototype.?|
 |Ans| The size could be made of 1 cubic metre(1m×1m×1m)|
-|2.| What should be the thickness of the wire u wanted it to be bent.?|
+|2.| What should be the thickness of the wire u wanted it to be bent?|
 |Ans| Minimum - 3mm , Maximum-5mm.| 
 |3.|Which kind of power source is used for the process?|
 |Ans|Alternatining current could be used as a power source.|
@@ -156,7 +156,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
+ "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and power consumption should be Minimum with no complexions."
 
 
 
