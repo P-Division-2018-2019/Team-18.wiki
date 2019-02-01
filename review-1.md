@@ -107,7 +107,7 @@ Step 1 : Prepare a list of design objectives
 |01|The prototype should be portable to use. |
 |02|It should be safe with no sharp edges and non-toxic materials.|
 |03|It should be able to bend into 3 to 4 shapes.|
-|04|It should be build using first graded materials.|
+|04|It should be built using first graded materials.|
 
 
 
