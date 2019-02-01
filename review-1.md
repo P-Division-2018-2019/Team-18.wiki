@@ -69,15 +69,14 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(6sq.cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
 |4.|Any safety measures to be taken?|
 |Ans|Yes, the prototype should not have sharp edges and it should be non-toxic.|
-|5.|For what all purposes do you need this prototype?|
-|Ans|For bending the bars and for straightening the bars.|
+
 |5.|What kind of other features you need in the prototype?|
-|Nothing other than the features mentioned above
+
 |Q.no.|Questions to identify constraints|
 |------|---------------------------------|
 |1.|What should be the size of the prototype.?|
 |Ans| The size could be made of 1 cubic metre(1m×1m×1m)|
-|2.| What should be the thickness of the wire u wanted it to be bent?|
+|2.| What should be the thickness of the wire u wanted it to be bent.?|
 |Ans| Minimum - 3mm , Maximum-5mm.| 
 |3.|Which kind of power source is used for the process?|
 |Ans|Alternatining current could be used as a power source.|
@@ -96,11 +95,15 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| Yes, it should stores the wires in the form of bundles.|
 |3.| Do you want the machine to cut the wires automatically?|
 |Ans| No, it can't cut the wire automatically.|
+|4.|For what all purposes do you need this prototype?|
+|Ans|For bending the bars and for straightening the bars.|
 |1.|Do yo want to align  and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
 |4.|Do you want any indication for the completion of process with a buzzer or a beep?|
+|Ans|Yes, it needs to give an indication|
 |5.|Do you also want the machine to cut the bars?|
+|Ans|No. We dont need it to cut the bars.|
 
 
 ##  1.1 Identify client's objective
@@ -156,7 +159,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and power consumption should be Minimum with no complexions."
+ "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .It should be able to align the pieces of bar and indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions."
 
 
 
