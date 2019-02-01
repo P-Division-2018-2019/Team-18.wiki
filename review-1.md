@@ -89,17 +89,14 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
 |2.|Do u want to store the wires. If then how?|
 |Ans| Yes, it should store the wires in the form of bundles.|
-|3.| Do you want the machine to cut the wires automatically?|
-|Ans| No, it can't cut the wire automatically.|
+|3.|Do you also want the machine to cut the bars?|
+|Ans|No. We dont need it to cut the bars.|
 |4.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars.|
 |5.|Do you want the prototype to adjust the size of bar before inserting it?|
-|Ans|Yes|
+|Ans|No|
 |6.|Do you want any indication for the completion of process with a buzzer or a beep?|
 |Ans|Yes, it needs to give an indication with buzzer.|
-|7.|Do you also want the machine to cut the bars?|
-|Ans|No. We dont need it to cut the bars.|
-
 
 ##  1.1 Identify client's objective
  
@@ -126,15 +123,22 @@ Step 1 : Prepare a list of design objectives
 
  "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
 
-## 1.3 Identify constraints
+## 1.2 Identify constraints
  
 1. The prototype should be able to consume low power from the source.
 
-2. There should no complexions in using it.
+2. The cost of the prototype should not exceed Rs.4000.
 
-3. The materials used should be of the first graded materials.
+3. Size of the machine to be 1*1*1 cubic meter.
 
-4. The cost of the prototype should not exceed Rs.4000.
+4. The materials used should be of the first graded materials.
+
+5. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm) 
+                                      circle    (5 sq.cm)
+                                      rectangle (15 cm)
+                                      square     (15 cm)]
+
+
 
 ## Problem definition version 1.2
 
