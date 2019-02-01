@@ -69,7 +69,6 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(5cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
 |4.|Any safety measures to be taken?|
 |Ans|Yes, the prototype should not have sharp edges and it should be non-toxic.|
-|5.|What kind of other features you need in the prototype?|
 
 |Q.no.|Questions to identify constraints|
 |------|---------------------------------|
@@ -94,10 +93,11 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| No, it can't cut the wire automatically.|
 |4.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars.|
-|2.|Do you want the prototype to adjust the size of bar before inserting it?|
-|3.|Do you want any indication for the completion of process with a buzzer or a beep?|
+|5.|Do you want the prototype to adjust the size of bar before inserting it?|
+|Ans|Yes|
+|6.|Do you want any indication for the completion of process with a buzzer or a beep?|
 |Ans|Yes, it needs to give an indication with buzzer.|
-|4.|Do you also want the machine to cut the bars?|
+|7.|Do you also want the machine to cut the bars?|
 |Ans|No. We dont need it to cut the bars.|
 
 
