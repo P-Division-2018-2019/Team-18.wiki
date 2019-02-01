@@ -59,31 +59,31 @@ They can bend TMT bars into different angles between 0°and 180°according to di
 Link: https://youtu.be/HPQbKTJPsU4
 
 
-|Sl.no.|Questions to establish client's objectives|
+|Q.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
-||When do u need this prototype to be built?|
+|1.|When do u need this prototype to be built?|
 |Ans| The prototype should be built in 11 weeks|
-|| Do u want the machine to be portable?|
+|2.| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
-||How many shapes do u want that prototype to bend the wires?|
+|3.|How many shapes do u want that prototype to bend the wires?|
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
-||Any safety measures to be taken?|
+|4.|Any safety measures to be taken?|
 |Ans|Yes, the prototype should not have sharp edges and it should be non-toxic|
-||For what all purposes do you need this prototype?|
+|5.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars|
-||How reliable should be your machine?|
+|6|How reliable should be your machine?|
 |Ans||
 |5.|What kind of other features you need in the prototype?|
 ||What quality of material do you need to design the prototype?|
 |Ans|
 
-|Sl.no.|Questions to identify constraints|
+|Q.no.|Questions to identify constraints|
 |------|---------------------------------|
-||What should be the size of the prototype.?|
+|1.|What should be the size of the prototype.?|
 |Ans| The size could be made of 1 cubic metre(1m*1m*1m)|
-|| What should be the thickness of the wire u wanted it to be bent.?|
+|2.| What should be the thickness of the wire u wanted it to be bent.?|
 |Ans|
-||Which kind of power source is used for the process?|
+|3.|Which kind of power source is used for the process?|
 |Ans|Alternatining current could be used as a power source.|
 |1.|what is your budget for the prototype?|
 |2.|How many bars do you need to be bent in 1 minute?|
@@ -92,12 +92,12 @@ Link: https://youtu.be/HPQbKTJPsU4
 |5.|what could be the minimum thickness of wire which can be bent by the machine?|
 
 
-|Sl.no.|Questions to establish functions|
+|Q.no.|Questions to establish functions|
 |------|--------------------------------|
-||How do u want the user to choose the wire to be bent in a desired shape?|
+|1.|How do u want the user to choose the wire to be bent in a desired shape?|
 |Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
-||Do you want to store the bent pieces of wire after its completion|
-|| Do you want the machine to cut the wires automatically?|
+|2.|Do you want to store the bent pieces of wire after its completion|
+|3.| Do you want the machine to cut the wires automatically?|
 |Ans| No, it can't cut the wire automatically.|
 |1.|Do yo want to align  and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
