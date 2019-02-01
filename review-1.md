@@ -129,13 +129,13 @@ Step 1 : Prepare a list of design objectives
 
 2. The cost of the prototype should not exceed Rs.4000.
 
-3. Size of the machine to be 1*1*1 cubic meter.
+3. Size of the machine to be 1x1x1 cubic meter.
 
 4. The materials used should be of the first graded materials.
 
-5. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm) 
-                                      circle    (5 sq.cm)
-                                      rectangle (15 cm)
+5. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm)____ 
+                                      circle    (5 sq.cm)____
+                                      rectangle (15 cm)____
                                       square     (15 cm)]
 
 
