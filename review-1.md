@@ -62,19 +62,20 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Sl.no.|Questions to establish client's objectives|
 |------|------------------------------------------|
 ||When do u need this prototype to be built?|
-|Ans.| The prototype should be built in 11 weeks|
+|Ans| The prototype should be built in 11 weeks|
 || Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 ||How many shapes do u want that prototype to bend the wires?|
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square,rectangle,circle and triangle.|
 ||Any safety measures to be taken?|
 |Ans|Yes, the prototype should not have sharp edges and it should be non-toxic|
-|1.|For what all purposes do you need this prototype?|
-|2.|When do you need the prototype?|
-|3.|Do you want it to be portable?|
-|4.|How reliable should be your machine?|
+||For what all purposes do you need this prototype?|
+|Ans|For bending the bars and for straightening the bars|
+||How reliable should be your machine?|
+|Ans||
 |5.|What kind of other features you need in the prototype?|
-|6.|What quality of material do you need to design the prototype?|
+||What quality of material do you need to design the prototype?|
+|Ans|
 
 |Sl.no.|Questions to identify constraints|
 |------|---------------------------------|
@@ -98,7 +99,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 ||Do you want to store the bent pieces of wire after its completion|
 || Do you want the machine to cut the wires automatically?|
 |Ans| No, it can't cut the wire automatically.|
-|1.|Do yo want to aligns and store the bent pieces of bar in container?|
+|1.|Do yo want to align  and store the bent pieces of bar in container?|
 |2.|Do you want the prototype to adjust the size of bar before inserting it?|
 |3.|Do you want any back-up mechanism to hold on the process?|
 |4.|Do you want any indication for the completion of process with a buzzer or a beep?|
