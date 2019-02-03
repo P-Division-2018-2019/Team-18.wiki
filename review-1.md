@@ -105,9 +105,12 @@ Step 1 : Prepare a list of design objectives
 |Sl.No|Objectives|
 |-----|----------|
 |01|The prototype should be portable to use. |
-|02|It should be safe with no sharp edges and non-toxic materials.|
+|02|It should be a solo wire bending machine.|
 |03|It should be able to bend into 3 to 4 shapes.|
-|04|It should be built using first graded materials.|
+|04|It should bend wires of multidiameter.|
+|05|It is designed to bend wires into multiple shapes.|
+|06|It needs to bend wires into multiple angles
+
 
 
 
@@ -124,19 +127,19 @@ Step 1 : Prepare a list of design objectives
  "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
 
 ## 1.2 Identify constraints
- 
-1. The prototype should be able to consume low power from the source.
 
-2. The cost of the prototype should not exceed Rs.4000.
+1. The cost of the prototype should not exceed Rs.4000.
 
-3. Size of the machine to be 1x1x1 cubic meter.
+2. Size of the machine to be 1x1x1 cubic meter.
 
-4. The materials used should be of the first graded materials.
+3. The materials used should be of the first graded materials.
 
-5. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm)____ 
+4. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm)____ 
                                       circle    (5 sq.cm)____
                                       rectangle (15 cm)____
                                       square     (15 cm)]
+5.Prototype has to be completed
+within 11 weeks.
 
 
 
