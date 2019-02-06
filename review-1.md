@@ -153,6 +153,8 @@ Step 1 : Prepare a list of design objectives
 
 5. The prototype made should bend the wires of 3 to 4 diameters. 
 
+6.
+
 
 
 ## Problem definition version 1.2
