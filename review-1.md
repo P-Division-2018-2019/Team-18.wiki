@@ -125,9 +125,13 @@ Step 1 : Prepare a list of design objectives
 |Multiple angels|0|0|0|0|***|0|
 
 ### Objectives according to P.C.C.:
+
 1.Machine should bend the wires into multiple shapes.
+
 2.Machine should be portable.
+
 3.A solo wire bending machine.
+
 4.It should bend the wires of multi diameters.
 
 ##  Problem definition version 1.1
@@ -140,14 +144,14 @@ Step 1 : Prepare a list of design objectives
 
 2. Size of the machine to be 1x1x1 cubic meter.
 
-3. 
-
-4. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm)____ 
+3. No. of shapes to be bent - 3 to 4 [triangle  ( 15 cm)____ 
                                       circle    (5 sq.cm)____
                                       rectangle (15 cm)____
                                       square     (15 cm)]
-5.Prototype has to be completed
-within 11 weeks.
+
+4. The machine should bend only one wire at a time.
+
+5. The prototype made should bend the wires of 3 to 4 diameters. 
 
 
 
