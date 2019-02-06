@@ -79,7 +79,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |2.| What should be the thickness of the wire u wanted it to be bent.?|
 |Ans| Minimum - 3mm , Maximum-5mm.| 
 |3.|Which kind of power source is used for the process?|
-|Ans|Alternatining current could be used as a power source.|
+|Ans|Alternating current could be used as a power source.|
 |4.|What is your budget for the prototype?|
 |Ans| Budget is upto Rs.3000 to Rs.4000|
 |5.|How many bars do you need to be bent in 1 minute?|
@@ -109,23 +109,30 @@ Step 1 : Prepare a list of design objectives
 |01|The prototype should be portable to use. |
 |02|It should be a solo wire bending machine.|
 |03|It should be able to bend into multiple shapes.|
-|04|It is designed to bend wires into multiple shapes.|
+|04| Multi-diameter wires.|
 |05|It should bend wires into multiple angles.|
 
-
+ 
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|Objectives|productivity|User-Friendly|Performance|Quality of materials|Total Score|
-|----------|------------|-------------|-----------|--------------------|-----------|
-|Productivity|***|0|0|0|0|
-|User-Friendly|1|***|0|1|2|
-|Performance|1|1|***|1|3|
-|Quality of materials|1|0|0|***|1|
+|Objectives|Portable|Solo wire bending|Multiple shapes|Multi diameter|Multiple angles|Total Score|
+|----------|--------|-----------------|---------------|--------------|---------------|-----------|
+|Portable|***|1|0|0|1|2|
+|Solo wire bending|0|***|0|1|1|2|
+|Multiple shapes|1|1|***|1|1|4|
+|Multi diameter|1|0|0|***|1|2|
+|Multiple angels|0|0|0|0|***|0|
+
+### Objectives according to P.C.C.:
+1.Machine should bend the wires into multiple shapes.
+2.Machine should be portable.
+3.A solo wire bending machine.
+4.It should bend the wires of multi diameters.
 
 ##  Problem definition version 1.1
 
- "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials".
+ "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending and should bend the wires of multiple diameters and it should be a portable machine".
 
 ## 1.2 Identify constraints
 
@@ -133,7 +140,7 @@ Step 1 : Prepare a list of design objectives
 
 2. Size of the machine to be 1x1x1 cubic meter.
 
-3. The materials used should be of the first graded materials.
+3. 
 
 4. No. of shapes to be bent - 3 to 4 [triangle  ( 15cm)____ 
                                       circle    (5 sq.cm)____
