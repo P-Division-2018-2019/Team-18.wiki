@@ -67,8 +67,8 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Ans| Yes, we need it to be portable.|
 |3.|How many shapes do u want that prototype to bend the wires?|
 |Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(5cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
-|4.|Any safety measures to be taken?|
-|Ans|Yes, the prototype should not have sharp edges and it should be non-toxic.|
+|4|Do u want the machine to bend multiwires at a time?|
+|Ans|No, it should be able to bend one wire at a time in a seriel manner.|
 
 |Q.no.|Questions to identify constraints|
 |------|---------------------------------|
