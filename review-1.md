@@ -108,8 +108,8 @@ Step 1 : Prepare a list of design objectives
 |-----|----------|
 |01|The prototype should be portable to use. |
 |02|It should be a solo wire bending machine.|
-|03|It should be able to bend into 3 to 4 shapes.|
-|04|It should bend wires of multidiameter.|
+|03|It should be able to bend into multiple shapes.|
+|04|It should bend wires of multi-diameter.|
 |05|It is designed to bend wires into multiple shapes.|
 |06|It needs to bend wires into multiple angles
 
