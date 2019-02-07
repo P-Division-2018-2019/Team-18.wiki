@@ -109,73 +109,78 @@ Step 1 : Prepare a list of design objectives
 |01|The prototype should be portable to use. |
 |02|It should be a solo wire bending machine.|
 |03|It should be able to bend into multiple shapes.|
-|04| Multi-diameter wires.|
+|04|It should bend the wires of Multiple diameter.|
 |05|It should bend wires into multiple angles.|
 
  
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|Objectives|Portablity|Solo wire bending|Multiple shapes|Multi angles|Cost effective|Total Score|
-|----------|--------|-----------------|---------------|--------------|---------------|-----------|
-|Portablity|***|1|0|0|1|2|
+|Objectives|Portable|Solo wire bending|Multiple shapes|Multi-diameter|Multi angles|Total Score|
+|----------|--------|-----------------|---------------|--------------|------------|-----------|
+|Portable|***|1|0|1|1|3|
 |Solo wire bending|0|***|0|1|1|2|
 |Multiple shapes|1|1|***|1|1|4|
-|Multi angles|1|0|0|***|1|2|
-Cost effective|0|0|0|0|***|0|
+|Multi-diameter|0|0|0|***|1|1|
+|Multi angles|0|0|0|0|***|0|
 
 ### Objectives according to P.C.C.:
 
-1.Machine should bend the wires into multiple shapes.
+ 1.Machine should bend the wires into multiple shapes.
 
-2.Machine should be portable.
+ 2.Machine should be portable.
 
-3.A solo wire bending machine.
+ 3.A solo wire bending machine.
 
-4.It should bend the wires of multi diameters.
+ 4.It should bend the wires of multi diameters.
+
+ 5.The machine should have the capacity of bending the wire in multiple angles. 
 
 ##  Problem definition version 1.1
 
- "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending and should bend the wires of multiple diameters and it should be a portable machine".
+ "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending machine and should bend the wires of multiple diameters, it should be a portable machine and also it must have a capacity of bending wire in multiple angles".
 
 ## 1.2 Identify constraints
 
-1. The cost of the prototype should not exceed Rs.4000.
+ 1. The cost of the prototype should not exceed Rs.4000.
 
-2. Size of the machine to be 1x1x1 cubic meter.
+ 2. Size of the machine to be 1x1x1 cubic meter.
 
-3. No. of shapes to be bent - 3 to 4 [triangle  ( 15 cm)____ 
+ 3. No. of shapes to be bent - 3 to 4 [triangle  ( 15 cm)____ 
                                       circle    (5 sq.cm)____
                                       rectangle (15 cm)____
                                       square     (15 cm)]
 
-4. The machine should bend only one wire at a time.
+ 4. The machine should bend only one wire at a time.
 
-5. The prototype made should bend the wires of 3 to 4 diameters. 
+ 5. The prototype made should bend the wires of 2 to 3 diameters and into desired(30,45,60,90,120) angles. 
 
-6.
+ 6. The prototype has to complete in 11 weeks.
 
 
 
 ## Problem definition version 1.2
 
- "Design a bar bending machine which should be capable of high performance,easy to use and should be made of qualitative materials.The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,rectangle].The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions and the prototype to be completed in 11 weeks."
+ "Design a bar bending machine which should be a portable machine and the machine should be capable of bending wires into 3 to 4 shapes,the machine should take only one wire at a time to bend and also it should have a capacity of bending the wires of 2 to 3 diameters into the desired angle (30,45,60,90,120).Cost of the machine should not exceed Rs. 4000/- and it should be completed in 11 weeks.
 
 ## 1.3 Establish Functions
 
-1.Bending bars into desired design with respect to different needs.
+ 1.Bending bars into desired design.
 
-2.Multi-directional setup to ensure designing in multiple ways.
+ 2.Pulling the wire.
 
-3.Indication of sound after the completion of the process using a buzzer.
+ 3.Multi-directional setup to ensure designing in multiple ways.
 
-4.Storing the wires in the form of bundles.
+ 4.Indication of sound after the completion of the process using a buzzer.
 
-5.To take the input from the user by a button.
+ 5.Storing the wires.
+
+ 6.To take the input from the user by a button.
+
 
 ## Problem definition version 1.3
 
- "Design a bar bending machine which is capable of high performance,easy to use and should be made of qualitative materials .The size of the prototype should not exceed 1 cubic meter and to be able to bend the wire into 3 to 4 shapes[triangle,square,circle,rectangle].It should take the input from the user by a button and should indicate with a buzzer after the completion of process.The cost of the product should not exceed Rs.4000 and Power consumption should be Minimum with no complexions and the prototype to be completed in 11 weeks."
+ "Design a portable bar bending machine which should pull the wire in bend it into the desired 3 to 4 shapes and it has to take only one wire a time to bend and also it should have a capacity of bending the wires of 2 to 3 diameters into the desired angle (30,45,60,90,120).It should indicate by sound after the completion of process using a buzzer and store the wires after process and it should take the input from the user by a button.The cost of the machine should not exceed Rs.4000/- and the prototype should be complete in 11 weeks.
 
 
 
