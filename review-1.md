@@ -116,13 +116,13 @@ Step 1 : Prepare a list of design objectives
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|Objectives|Portable|Solo wire bending|Multiple shapes|Multi diameter|Multiple angles|Total Score|
+|Objectives|Portablity|Solo wire bending|Multiple shapes|Multi angles|Cost effective|Total Score|
 |----------|--------|-----------------|---------------|--------------|---------------|-----------|
-|Portable|***|1|0|0|1|2|
+|Portablity|***|1|0|0|1|2|
 |Solo wire bending|0|***|0|1|1|2|
 |Multiple shapes|1|1|***|1|1|4|
-|Multi diameter|1|0|0|***|1|2|
-|Multiple angels|0|0|0|0|***|0|
+|Multi angles|1|0|0|***|1|2|
+Cost effective|0|0|0|0|***|0|
 
 ### Objectives according to P.C.C.:
 
