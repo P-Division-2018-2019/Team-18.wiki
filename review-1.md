@@ -153,9 +153,9 @@ Step 1 : Prepare a list of design objectives
 
  4. The machine should bend only one wire at a time.
 
- 5. The prototype made should bend the wires of 2 to 3 diameters. 
+ 5. The prototype should bend the wires of 2 to 3 diameters. 
 
- 6. The prototype has to complete in 11 weeks.
+ 6. The prototype has to be completed in 11 weeks.
 
 
 
@@ -167,9 +167,7 @@ Step 1 : Prepare a list of design objectives
 
  1.Bending bars into desired design.
 
- 2.Pulling the wire.
-
- 3.Straightening of the wire.
+ 2.Straightening of the wire.
 
  3.Multi-directional setup to ensure designing in multiple ways.
 
@@ -182,7 +180,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening the wire and  bending the wire into the desired 3 to 4 shapes and it has to take only one wire a time to bend,also it should have a capacity of bending the wires of 2 to 3 diameters.It should indicate by sound after the completion of process using a buzzer and store the wires after process and it should take the input from the user by a button.The cost of the machine should not exceed Rs.4000/- and the prototype should be complete in 11 weeks.
+ "Design a portable bar bending machine which should be capable of straightening the wire and bending the wire into the desired 3 to 4 shapes and it has to take only one wire at a time to bend,also it should have a capacity of bending the wires of 2 to 3 different diameters.It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer and store the wires after process.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks.
 
 
 
