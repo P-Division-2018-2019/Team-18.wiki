@@ -109,7 +109,7 @@ Step 1 : Prepare a list of design objectives
 |01|The prototype should be portable to use. |
 |02|It should be a solo wire bending machine.|
 |03|It should be able to bend into multiple shapes.|
-|04|It should bend the wires of Multiple diameter.|
+|04|It should bend the wires of Multi-diameters.|
 |05|It should bend wires into multiple angles.|
 
  
@@ -153,7 +153,7 @@ Step 1 : Prepare a list of design objectives
 
  4. The machine should bend only one wire at a time.
 
- 5. The prototype made should bend the wires of 2 to 3 diameters and into desired(30,45,60,90,120) angles. 
+ 5. The prototype made should bend the wires of 2 to 3 diameters. 
 
  6. The prototype has to complete in 11 weeks.
 
@@ -161,7 +161,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.2
 
- "Design a bar bending machine which should be a portable machine and the machine should be capable of bending wires into 3 to 4 shapes,the machine should take only one wire at a time to bend and also it should have a capacity of bending the wires of 2 to 3 diameters into the desired angle (30,45,60,90,120).Cost of the machine should not exceed Rs. 4000/- and it should be completed in 11 weeks.
+ "Design a bar bending machine which should be a portable machine and the machine should be capable of bending wires into 3 to 4 shapes,the machine should take only one wire at a time to bend and also it should have a capacity of bending the wires of 2 to 3 diameters.Cost of the machine should not exceed Rs. 4000/- and it should be completed in 11 weeks.
 
 ## 1.3 Establish Functions
 
@@ -182,7 +182,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening the wire and  bending the wire into the desired 3 to 4 shapes and it has to take only one wire a time to bend and also it should have a capacity of bending the wires of 2 to 3 diameters into the desired angle (30,45,60,90,120).It should indicate by sound after the completion of process using a buzzer and store the wires after process and it should take the input from the user by a button.The cost of the machine should not exceed Rs.4000/- and the prototype should be complete in 11 weeks.
+ "Design a portable bar bending machine which should be capable of straightening the wire and  bending the wire into the desired 3 to 4 shapes and it has to take only one wire a time to bend,also it should have a capacity of bending the wires of 2 to 3 diameters.It should indicate by sound after the completion of process using a buzzer and store the wires after process and it should take the input from the user by a button.The cost of the machine should not exceed Rs.4000/- and the prototype should be complete in 11 weeks.
 
 
 
