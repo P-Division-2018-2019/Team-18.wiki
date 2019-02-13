@@ -26,8 +26,8 @@
 |1.|Straightening|
 |2.|Bending|
 |3.|Indication|
-|4.|Dispensing|
-
+|4.|storing|
+|5.|User-input|
 
 
 
@@ -49,6 +49,7 @@
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
+|1.|User-input|Remote|||voice recognition|
 |1.|Holding|Rollers|Robotic arm|Cargo bar holder|Grasper|
 |2.|Bending|Motor|Gear system|strong bar|Conduit Bender|
 |3.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
