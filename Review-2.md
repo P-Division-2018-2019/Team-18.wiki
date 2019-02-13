@@ -11,5 +11,8 @@
 |3.|User input|Buzzer|
 
 
+![](https://user-images.githubusercontent.com/46956477/52691603-4ec2f200-2f87-11e9-92fa-06542f1945a9.png)
+
+
 ## Functions of the system:
 
