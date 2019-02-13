@@ -4,7 +4,7 @@
 
 
 
-|Sl.no||Inputs|Outputs|
+|Sl.no|Inputs|Outputs|
 |-----|------|-------|
 |1.|Electrical energy|Mechanical Energy|
 |2.|Unshaped wire| Desired shaped wire|
