@@ -23,11 +23,12 @@
 
 |Sl.no.|Functions|
 |------|---------|
-|1.|Straightening|
-|2.|Bending|
-|3.|Indication|
-|4.|storing|
-|5.|User-input|
+|1.|User-input|
+|2.|Straightening|
+|3.|Bending|
+|4.|Indication|
+|5.|Dispensing|
+
 
 
 
@@ -49,12 +50,12 @@
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|User-input|Remote|||voice recognition|
-|1.|Holding|Rollers|Robotic arm|Cargo bar holder|Grasper|
-|2.|Bending|Motor|Gear system|strong bar|Conduit Bender|
-|3.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
-|4.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
-|5.|Notification|Speaker|Vibration|LED||
+|1.|User-input|Remote|||Voice recognition|
+|2.|Holding|Rollers|Robotic arm|Cargo bar holder|Grasper|
+|3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
+|4.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
+|5.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
+|6.|Notification|Speaker|Vibration|LED||
 
 
 
