@@ -45,4 +45,16 @@
 
 
 
+## Morphological chart
+
+|Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|--------|------|------|------|------|
+|1.|Holding|Rollers|Robotic arm|clip||
+|2.|Feeding|Manual|Automatic|||
+|3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
+|4.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
+|5.|Storing|Container||||
+|6.|Notification|Speaker|Vibration|LED||
+
+
 
