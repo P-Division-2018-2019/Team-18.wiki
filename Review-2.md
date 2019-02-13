@@ -49,12 +49,11 @@
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|Holding|Rollers|Robotic arm|clip||
-|2.|Feeding|Manual|Automatic|||
-|3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
-|4.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
-|5.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
-|6.|Notification|Speaker|Vibration|LED||
+|1.|Holding|Rollers|Robotic arm|Cargo bar holder|Grasper|
+|2.|Bending|Motor|Gear system|strong bar|Conduit Bender|
+|3.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
+|4.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
+|5.|Notification|Speaker|Vibration|LED||
 
 
 
