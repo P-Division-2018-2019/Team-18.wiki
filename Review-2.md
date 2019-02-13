@@ -53,7 +53,7 @@
 |2.|Feeding|Manual|Automatic|||
 |3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
 |4.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
-|5.|Dispensing|Belt drive|Slider|Mechanical push|Container|
+|5.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
 |6.|Notification|Speaker|Vibration|LED||
 
 
