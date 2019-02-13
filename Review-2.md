@@ -54,7 +54,7 @@
 |1.|User-input|Remote|Functional keys|Voice recognition||
 |2.|Holding|Rollers|Robotic arm|Cargo bar holder|Grasper|
 |3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
-|4.|Sensing|IR sensor|Light sensor|Laser|Ultrasonic|
+|4.|Sensing|IR sensor|Laser|Position sensor||
 |5.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
 |6.|Notification|Speaker|Vibration|LED||
 
