@@ -66,7 +66,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |2.| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 |3.|How many shapes do u want that prototype to bend the wires?|
-|Ans|The prototype could be able to  bend the wires into 3 to 4 shapes of square(5cm),rectangle(15cm),circle(5sq.cm)and triangle(12cm).|
+|Ans|The prototype could be able to  bend the wires into 3 shapes {square(24 cm),rectangle(8*4 cm*cm),triangle(24 cm).|
 |4|Do you want the machine to bend multiwires at a time?|
 |Ans|No, it should be able to bend one wire at a time in a seriel manner.|
 |5.| Do you want it to bend the wire in multiple angles?|
@@ -88,11 +88,11 @@ Link: https://youtu.be/HPQbKTJPsU4
 |Q.no.|Questions to establish functions|
 |------|--------------------------------|
 |1.|How do u want the user to choose the wire to be bent in a desired shape?|
-|Ans| The user to be provided with  the buttons as a input to be bent in the desird shape.|
+|Ans| The user to be provided with  the buttons as a input to be bent in the desired shape.|
 |2.|Do u want to store the wires. If then how?|
 |Ans| Yes, it should store the wires in the form of bundles.|
 |3.|Do you also want the machine to cut the bars?|
-|Ans|No. We dont need it to cut the bars.|
+|Ans|No. We don't need it to cut the bars.|
 |4.|For what all purposes do you need this prototype?|
 |Ans|For bending the bars and for straightening the bars.|
 |5.|Do you want the prototype to adjust the size of bar before inserting it?|
@@ -116,13 +116,12 @@ Step 1 : Prepare a list of design objectives
 
 
 ## 1.2 Prioritize the identified design objectives(Pair-Wise Comparison Chart)
-|Objectives|Portable|Solo wire bending|Multiple shapes|Multi-diameter|Multi angles|Total Score|
-|----------|--------|-----------------|---------------|--------------|------------|-----------|
-|Portable|***|1|0|1|1|3|
-|Solo wire bending|0|***|0|1|1|2|
-|Multiple shapes|1|1|***|1|1|4|
-|Multi-diameter|0|0|0|***|1|1|
-|Multi angles|0|0|0|0|***|0|
+|Objectives|Portable|Solo wire bending|Multiple shapes|Multi-diameter|Total Score|
+|----------|--------|-----------------|---------------|--------------|-----------|
+|Portable|***|1|0|1|2|
+|Solo wire bending|0|***|0|1|1|
+|Multiple shapes|1|1|***|1|3|
+|Multi-diameter|0|0|0|***|1|
 
 ### Objectives according to P.C.C.:
 
@@ -138,7 +137,7 @@ Step 1 : Prepare a list of design objectives
 
 ##  Problem definition version 1.1
 
- "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending machine and should bend the wires of multiple diameters, it should be a portable machine and also it must have a capacity of bending wire in multiple angles".
+ "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending machine and should bend the wires of multiple diameters, it should be a portable machine.".
 
 ## 1.2 Identify constraints
 
@@ -158,7 +157,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.2
 
- "Design a bar bending machine which should be a portable machine and the machine should be capable of bending wires into 3 shapes(triangle,square,rectangle),the machine should take only one wire at a time to bend and also it should have a capacity of bending the wires of diameters in the range of 3mm to 5mm . Cost of the machine should not exceed Rs. 4000/- and it should be completed in 11 weeks".
+ "Design a bar bending machine which should be a portable machine and the machine should be capable of bending wires into 3 shapes(triangle,square,rectangle),the machine should take only one wire at a time to bend and also it should have a capacity of bending the wires of diameters in the range of 2mm to 5mm . Cost of the machine should not exceed Rs. 4000/- and it should be completed in 11 weeks".
 
 ## 1.3 Establish Functions
 
@@ -177,7 +176,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the desired 3[triangle(24 cm)___square(24 cm)___rectangle(8*4 cm*cm)] shapes and it has to take only one wire at a time to bend,also it should have a capacity of bending the wires of diameters in the range of (3mm to 5mm).It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer and store the wires after process.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
+ "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the desired 3[triangle(24 cm)___square(24 cm)___rectangle(8*4 cm*cm)] shapes and it has to take only one wire at a time to bend,also it should have a capacity of bending the wires of diameters in the range of (2mm to 5mm).It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer and store the wires after process.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
 
 
 
