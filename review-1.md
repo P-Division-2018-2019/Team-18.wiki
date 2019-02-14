@@ -176,7 +176,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the desired 3[triangle(24 cm)___square(24 cm)___rectangle(8#4 cm#cm)] shapes and it has to take only one wire at a time to bend,also it should have a capacity of bending the wires of diameters in the range of (2mm to 5mm).It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer and store the wires after process.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
+ "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the 3 desired [triangle(24 cm)___square(24 cm)___rectangle(8#4 cm#cm)] shapes and it has to take only one wire at a time to bend also it should have a capacity of bending the wires of diameters in the range of (2mm to 5mm).It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer and store the wires after process.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
 
 
 
