@@ -145,7 +145,7 @@ Step 1 : Prepare a list of design objectives
  1. The cost of the prototype should not exceed Rs.4000.
 
  2. No. of shapes to be bent - 3 [triangle  ( 15 cm)____ 
-                                      rectangle (10*5 cm*cm)____
+                                      rectangle (10/5 cm*cm)____
                                       square     (10 cm)]
 
  3. The machine should bend only one wire at a time.
