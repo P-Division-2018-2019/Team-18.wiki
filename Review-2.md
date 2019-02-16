@@ -53,8 +53,8 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Functional keys|Voice recognition|Bluetooth|
-|2.|Holding|Rollers|Cargo bar holder|Grasper|Vice|
-|3.|Feeding|||||
+|2.|Holding|Cargo bar holder|Grasper|Vice|Wooden plank|
+|3.|Feeding|Stepper motors|Conveyor belt dirve|Rollers||
 |4.|Bending|Stepper motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |5.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Speaker|Vibration|LED|SMS|
