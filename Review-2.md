@@ -53,7 +53,7 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Functional keys|Voice recognition||
-|2.|Holding|Rollers|Cargo bar holder|Grasper||
+|2.|Holding|Rollers|Cargo bar holder|Grasper|Vice|
 |3.|Bending|Motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |4.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Speaker|Vibration|LED|SMS|
