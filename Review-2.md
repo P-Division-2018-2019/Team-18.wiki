@@ -54,7 +54,7 @@
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Functional keys|Voice recognition|Bluetooth|
 |2.|Holding|Rollers|Cargo bar holder|Grasper|Vice|
-|3.|Bending|Motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
+|3.|Bending|Stepper motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |4.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Speaker|Vibration|LED|SMS|
 
