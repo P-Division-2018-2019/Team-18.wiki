@@ -9,8 +9,8 @@
 |Sl.no|Inputs|Outputs|
 |-----|------|-------|
 |1.|Electrical energy|Mechanical Energy|
-|2.|Unshaped wire| Desired shaped wire|
-|3.|User input|Buzzer|
+|2.|Straight wire| Desired shaped wire|
+|3.|User input|Notification|
 
 
 #                                   Black box
@@ -26,9 +26,9 @@
 |Sl.no.|Functions|
 |------|---------|
 |1.|User-input|
-|2.|Straightening|
-|3.|Bending|
-|4.|Indication|
+|2.|Bending|
+|3.|Indication|
+|4.|Storing/Dispensing|
 
 ![](https://user-images.githubusercontent.com/46956477/52703209-d4ed3180-2fa3-11e9-9a74-1e3af7e544ca.png)
 
