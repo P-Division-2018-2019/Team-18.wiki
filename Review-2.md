@@ -52,12 +52,11 @@
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|User-input|Remote|Functional keys|Voice recognition||
+|1.|User-input|IR Remote|Functional keys|Voice recognition||
 |2.|Holding|Rollers|Cargo bar holder|Grasper||
-|3.|Bending|Motor|Gear system|strong bar|Conduit Bender|
+|3.|Bending|Motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |4.|Sensing|IR sensor|Laser|Position sensor||
-|5.|Dispensing|Conveyor belt|Slider|Mechanical push|Container|
-|6.|Notification|Speaker|Vibration|LED||
+|6.|Notification|Speaker|Vibration|LED|SMS|
 
 
 
