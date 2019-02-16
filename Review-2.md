@@ -58,7 +58,7 @@
 |4.|Bending|Stepper motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |5.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Speaker|Vibration|LED|SMS|
-|7.|Dispensing|||||
+|7.|Dispensing|Roll slider|Conveyor belt drives|Container||
 
 
 
