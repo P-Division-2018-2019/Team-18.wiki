@@ -49,12 +49,12 @@
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|User-input|IR Remote|Functional keys|Voice recognition|Bluetooth|
+|1.|User-input|IR Remote|Buttons|Voice recognition|Bluetooth|
 |2.|Holding|Cargo bar holder|Grasper|Vice|Wooden plank|
 |3.|Feeding|Stepper motors|Conveyor belt dirve|Rollers||
 |4.|Bending|Stepper motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |5.|Sensing|IR sensor|Laser|Position sensor||
-|6.|Notification|Speaker|Vibration|LED|SMS|
+|6.|Notification|Buzzer|Vibration|LED|SMS|
 |7.|Dispensing|Roll slider|Conveyor belt drives|Container||
 
 
@@ -63,13 +63,19 @@
 ### Design-1
 |Functions|Means|
 |---------|-----|
-|User-input||
-|Holding||
-|Feeding||
-|Bending||
-|Sensing||
-|Notification||
-|Dispensing||
+|User-input|2|
+|Holding|2|
+|Feeding|1|
+|Bending|2|
+|Sensing|1|
+|Notification|3|
+|Dispensing|3|
+
+
+
+
+
+![](https://user-images.githubusercontent.com/46956477/52911420-91f3cc80-32c9-11e9-94db-346dbcaeb20e.jpg)
 
 
 
