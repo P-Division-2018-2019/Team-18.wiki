@@ -89,17 +89,15 @@
 ### Design-2
 |Functions|Means|
 |---------|-----|
-|User-input||
-|Holding||
-|Feeding||
-|Bending||
-|Sensing||
-|Notification||
-|Dispensing||
+|User-input|3|
+|Holding|1|
+|Feeding|3|
+|Bending|3|
+|Sensing|3|
+|Notification|1|
+|Dispensing|2|
 
-
-
-
+![](https://user-images.githubusercontent.com/46956477/52911958-be5f1700-32d0-11e9-9c1f-419221c8e232.jpg)
 
 ### Design-3
 |Functions|Means|
