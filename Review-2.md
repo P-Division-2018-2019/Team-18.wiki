@@ -51,11 +51,11 @@
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Buttons|Voice recognition|Bluetooth|
 |2.|Holding|Cargo bar holder|Grasper|Vice|Wooden plank|
-|3.|Feeding|Stepper motor|Conveyor belt dirve|Rollers||
-|4.|Bending|Strong bar|Gear system|Pneumatic bender|Conduit Bender|strong bar|
+|3.|Feeding|Stepper motor|Conveyor belt drive|Rollers||
+|4.|Bending|Solenoid pin|Gear system|Pneumatic bender|Conduit Bender|
 |5.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Buzzer|Vibration|LED|SMS|
-|7.|Dispensing|Roll slider|Conveyor belt drives|Container||
+|7.|Dispensing|Roll slider|Conveyor belt drives|Mechanical push||
 
 
 ## Concept design
@@ -102,13 +102,13 @@
 ### Design-3
 |Functions|Means|
 |---------|-----|
-|User-input||
-|Holding||
-|Feeding||
-|Bending||
-|Sensing||
-|Notification||
-|Dispensing||
+|User-input|1|
+|Holding|3|
+|Feeding|4|
+|Bending|3|
+|Sensing|1|
+|Notification|2|
+|Dispensing|1|
 
 
 ![](https://user-images.githubusercontent.com/46956493/52912531-8eb40d00-32d8-11e9-9240-0eb236e983d6.jpg)
@@ -119,11 +119,10 @@
 ### Design-4
 |Functions|Means|
 |---------|-----|
-|User-input||
-|Holding||
-|Feeding||
-|Bending||
-|Sensing||
-|Notification||
-|Dispensing||
-
+|User-input|4|
+|Holding|4|
+|Feeding|3|
+|Bending|1|
+|Sensing|2|
+|Notification|4|
+|Dispensing|4|
