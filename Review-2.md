@@ -55,7 +55,7 @@
 |4.|Bending|Solenoid pin|Gear system|Pneumatic bender|Conduit Bender|
 |5.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Buzzer|Vibration|LED|SMS|
-|7.|Dispensing|Roll slider|Conveyor belt drives|Mechanical push||
+|7.|Dispensing|Roll slider|Conveyor belt drives|Mechanical push|Container|
 
 
 ## Concept design
