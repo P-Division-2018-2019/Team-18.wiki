@@ -30,8 +30,7 @@
 |3.|Indication|
 |4.|Dispensing|
 
-![](https://user-images.githubusercontent.com/46956477/52703209-d4ed3180-2fa3-11e9-9a74-1e3af7e544ca.png)
-
+# Functional tree
 
 
 
@@ -44,9 +43,7 @@
 
 
 
-![](https://user-images.githubusercontent.com/46956477/52691696-a8c3b780-2f87-11e9-802d-6ec99c415256.png)
-
-
+![](https://user-images.githubusercontent.com/46956477/52909677-74ffcf00-32b2-11e9-8ab8-ce5e4f24b47c.jpg)
 
 ## Morphological chart
 
