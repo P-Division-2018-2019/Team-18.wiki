@@ -58,4 +58,66 @@
 |7.|Dispensing|Roll slider|Conveyor belt drives|Container||
 
 
+## Concept design
+
+### Design-1
+|Functions|Means|
+|---------|-----|
+|User-input||
+|Holding||
+|Feeding||
+|Bending||
+|Sensing||
+|Notification||
+|Dispensing||
+
+
+
+
+
+
+
+
+### Design-2
+|Functions|Means|
+|---------|-----|
+|User-input||
+|Holding||
+|Feeding||
+|Bending||
+|Sensing||
+|Notification||
+|Dispensing||
+
+
+
+
+
+### Design-3
+|Functions|Means|
+|---------|-----|
+|User-input||
+|Holding||
+|Feeding||
+|Bending||
+|Sensing||
+|Notification||
+|Dispensing||
+
+
+
+
+
+
+
+### Design-4
+|Functions|Means|
+|---------|-----|
+|User-input||
+|Holding||
+|Feeding||
+|Bending||
+|Sensing||
+|Notification||
+|Dispensing||
 
