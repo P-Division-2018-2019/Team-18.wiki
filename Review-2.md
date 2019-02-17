@@ -18,7 +18,7 @@
 
 
 
-![](https://user-images.githubusercontent.com/46956477/52691603-4ec2f200-2f87-11e9-92fa-06542f1945a9.png)
+![](https://user-images.githubusercontent.com/46956477/52909651-1fc3bd80-32b2-11e9-9500-ad3f68f6eb36.jpg)
 
 
 ## Functions of the system:
