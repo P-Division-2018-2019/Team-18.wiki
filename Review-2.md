@@ -126,3 +126,5 @@
 |Sensing|2|
 |Notification|4|
 |Dispensing|3|
+
+![](https://user-images.githubusercontent.com/46956493/52912755-c2dcfd00-32db-11e9-8b63-6f5d4a50a916.jpg)
