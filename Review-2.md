@@ -125,4 +125,4 @@
 |Bending|1|
 |Sensing|2|
 |Notification|4|
-|Dispensing|4|
+|Dispensing|3|
