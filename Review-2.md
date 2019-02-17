@@ -51,8 +51,8 @@
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Buttons|Voice recognition|Bluetooth|
 |2.|Holding|Cargo bar holder|Grasper|Vice|Wooden plank|
-|3.|Feeding|Stepper motors|Conveyor belt dirve|Rollers||
-|4.|Bending|Stepper motor|Gear system|Pneumatic bender|Conduit Bender|strong bar|
+|3.|Feeding|Stepper motor|Conveyor belt dirve|Rollers||
+|4.|Bending|Strong bar|Gear system|Pneumatic bender|Conduit Bender|strong bar|
 |5.|Sensing|IR sensor|Laser|Position sensor||
 |6.|Notification|Buzzer|Vibration|LED|SMS|
 |7.|Dispensing|Roll slider|Conveyor belt drives|Container||
