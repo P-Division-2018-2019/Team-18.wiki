@@ -1,6 +1,4 @@
-CONCEPT SELECTION [PUGH CHART]
-Jump to bottom
-PranavPatil1613 edited this page 11 minutes ago · 1 revision
+
 WEIGHTAGE FOR THE STATED OBJECTIVES
 
 SL.NO:	OBJECTIVES:	WEIGHTAGE:
