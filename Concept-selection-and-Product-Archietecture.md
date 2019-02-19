@@ -29,39 +29,31 @@
 |7.|- Score||||||					
 |8.|Total||||||	
 				
-The best concept selected is::
+**The best concept selected is:**
 
-JUSTIFICATIONS::
+## JUSTIFICATION:
 
-DESIGN IDEA NO : 1
 
-SL.NO:	OBJECTIVES:	SCORE GIVEN:	JUSTIFICATION:
-1.	High Production Rate		
-2.	Quick Bending		
-3.	Portable		
-4.	Multiple Bending in a Single Bar		
-5.	Automatic Dispensing		
-DESIGN IDEA NO : 2
 
-SL.NO:	OBJECTIVES:	SCORE GIVEN:	JUSTIFICATION:
-1.	High Production Rate		
-2.	Quick Bending		
-3.	Portable		
-4.	Multiple Bending in a Single Bar		
-5.	Automatic Dispensing		
-DESIGN IDEA NO : 3
-
-SL.NO:	OBJECTIVES:	SCORE GIVEN:	JUSTIFICATION:
-1.	High Production Rate		
-2.	Quick Bending		
-3.	Portable		
-4.	Multiple Bending in a Single Bar		
-5.	Automatic Dispensing		
-DESIGN IDEA NO : 4
-
-SL.NO:	OBJECTIVES:	SCORE GIVEN:	JUSTIFICATION:
-1.	High Production Rate		
-2.	Quick Bending		
-3.	Portable		
-4.	Multiple Bending in a Single Bar		
-5.	Automatic Dispensing		
+|Design.No|Objectives|Score Given|Justification|
+|---------|----------|-----------|-------------|
+|1.||||
+|  ||||
+|  ||||
+|  ||||
+|2.||||
+|  ||||
+|  ||||
+|  ||||
+|3.||||
+|  ||||
+|  ||||
+|  ||||
+|4.||||
+|  ||||
+|  ||||
+|  ||||
+	
+## Selection of design
+### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.so,design 1 is selected	
+		
