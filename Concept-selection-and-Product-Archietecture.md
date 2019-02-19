@@ -96,6 +96,47 @@
 
 
 
+## Interactions between subsystems
+**1.**
+
+|||||
+|------||||
+|Energy||||
+|Data||||
+|Material||||
+|Spatial||||
+
+**Justification**
+
+
+
+
+**2.**
+
+|||||
+|------||||
+|Energy||||
+|Data||||
+|Material||||
+|Spatial||||
+
+**Justification**
+
+
+
+**3.**
+
+|||||
+|------||||
+|Energy||||
+|Data||||
+|Material||||
+|Spatial||||
+
+**Justification**
+
+
+
 
 
 
