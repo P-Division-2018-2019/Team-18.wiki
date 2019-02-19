@@ -133,8 +133,6 @@ Step 1 : Prepare a list of design objectives
 
  4.It should bend the wires of multi diameters.
 
- 5.The machine should have the capacity of bending the wire in multiple angles. 
-
 ##  Problem definition version 1.1
 
  "Design a bar bending machine which should bend the given wire into multiple shapes,it should be a solo wire bending machine and should bend the wires of multiple diameters, it should be a portable machine.".
