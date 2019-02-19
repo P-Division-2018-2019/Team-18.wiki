@@ -17,15 +17,15 @@
 
 |SL.NO|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |-----|----------|---------|-------------|-------------|-------------|-------------|
-|1.|Multiple-shapes|9|||||
-|2.|Portable|7|||||
-|3.|Solo-wire bending|6|||||
-|4.|Multi-diameter|4|||||					
-|5.|+ Score||||||					
-|6.|- Score||||||					
-|8.|Total||||||	
+|1.|Multiple-shapes|9|+|+|Datum|0|
+|2.|Portable|7|++|0|Datum|-|
+|3.|Solo-wire bending|6|0|0|Datum|0|
+|4.|Multi-diameter|4|0|-|Datum|+|
+|5.|+ Score||23|9|Datum|4|					
+|6.|- Score||0|4|Datum|7|					
+|7.|Total||23|5|Datum|-3|	
 				
-**The best concept selected is:**
+**The best concept selected is:Design 1**
 
 ## JUSTIFICATION:
 
@@ -33,7 +33,7 @@
 
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
-|1.||||
+|1.|Multiple-shapes|||
 |  ||||
 |  ||||
 |  ||||
