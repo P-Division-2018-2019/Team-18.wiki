@@ -1,4 +1,5 @@
 ## Identified and prioritised objectives:
+
 1.Multiple-shapes. 
 2.Portable.
 3.Solo-wire bending.
@@ -39,7 +40,7 @@
 |  |Multi-diameter|0||
 |2.|Multiple-shapes|9||
 |  |Portable|0||
-|  |Solo-wire bending|-6|||
+|  |Solo-wire bending|0|||
 |  |Multi-diameter|-4||
 |3.|Multiple-shapes|Datum||
 |  |Portable|Datum||
