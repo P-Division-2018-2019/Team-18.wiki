@@ -33,22 +33,22 @@
 
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
-|1.|Multiple-shapes|||
-|  |Portable|||
-|  |Solo-wire bending|||
-|  |Multi-diameter|||
-|2.|Multiple-shapes|||
-|  |Portable|||
-|  |Solo-wire bending||||
-|  |Multi-diameter|||
-|3.|Multiple-shapes|||
-|  |Portable|||
-|  |Solo-wire bending|||
-|  |Multi-diameter|||
-|4.|Multiple-shapes|||
-|  |Portable|||
-|  |Solo-wire bending|||
-|  |Multi-diameter|||
+|1.|Multiple-shapes|9||
+|  |Portable|14||
+|  |Solo-wire bending|0||
+|  |Multi-diameter|0||
+|2.|Multiple-shapes|9||
+|  |Portable|0||
+|  |Solo-wire bending|-6|||
+|  |Multi-diameter|-4||
+|3.|Multiple-shapes|Datum||
+|  |Portable|Datum||
+|  |Solo-wire bending|Datum||
+|  |Multi-diameter|Datum||
+|4.|Multiple-shapes|0||
+|  |Portable|-7||
+|  |Solo-wire bending|0||
+|  |Multi-diameter|4||
 	
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.so,design 1 is selected	
