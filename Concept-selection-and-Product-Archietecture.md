@@ -1,9 +1,11 @@
 ## Identified and prioritised objectives:
+**1.Multiple-shapes.**
+ 
+**2.Portable.**
+ 
+**3.Solo-wire bending.**
 
-1.Multiple-shapes. 
-2.Portable.
-3.Solo-wire bending.
-4.Multi-diameter.
+**4.Multi-diameter.**
 
 ## Weightage for the Objectives:
 
@@ -52,11 +54,27 @@
 |  |Multi-diameter|4||
 	
 ## Selection of design
-### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.so,design 1 is selected	
+### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.So,design-1 is selected	
 		
 
 ## Function Tree:
 
+
+
+
+
+
+
+
+
+
+
+### Function and subfunctions
+|Sl.no|Function|Subfunctions|
+|1.|||
+|2.|||
+|3.|||
+|4.|||
 
 
 
