@@ -57,3 +57,12 @@
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.so,design 1 is selected	
 		
+
+## Function Tree:
+
+
+
+
+
+
+
