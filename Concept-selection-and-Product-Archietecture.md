@@ -25,7 +25,7 @@
 |6.|- Score||0|4|Datum|7|					
 |7.|Total||23|5|Datum|-3|	
 				
-**The best concept selected is:Design 1**
+**The best concept selected is: Design 1**
 
 ## JUSTIFICATION:
 
@@ -34,21 +34,21 @@
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
 |1.|Multiple-shapes|||
-|  ||||
-|  ||||
-|  ||||
-|2.||||
-|  ||||
-|  ||||
-|  ||||
-|3.||||
-|  ||||
-|  ||||
-|  ||||
-|4.||||
-|  ||||
-|  ||||
-|  ||||
+|  |Portable|||
+|  |Solo-wire bending|||
+|  |Multi-diameter|||
+|2.|Multiple-shapes|||
+|  |Portable|||
+|  |Solo-wire bending||||
+|  |Multi-diameter|||
+|3.|Multiple-shapes|||
+|  |Portable|||
+|  |Solo-wire bending|||
+|  |Multi-diameter|||
+|4.|Multiple-shapes|||
+|  |Portable|||
+|  |Solo-wire bending|||
+|  |Multi-diameter|||
 	
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.so,design 1 is selected	
