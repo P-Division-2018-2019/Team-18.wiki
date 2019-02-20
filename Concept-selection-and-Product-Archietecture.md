@@ -70,13 +70,6 @@
 
 
 
-### Function and subfunctions
-|Sl.no|Function|Subfunctions|
-|-----|--------|------------|
-|1.|||
-|2.|||
-|3.|||
-|4.|||
 
 
 ## Clustering of the systems
@@ -111,10 +104,8 @@
 |Spatial||||
 
 **Justification**:
-       **Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
-
-
+**Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
 **2.**
 
@@ -125,7 +116,8 @@
 |Material||||
 |Spatial||||
 
-**Justification**
+**Justification**:
+
 **Mechanism Unit->Input Unit(Data):** Mechanism Unit takes the command from the Input Unit to initiate the bending process by taking a desired shape as input from the user.
 
 **Mechanism Unit->Output Unit(Data):** Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
@@ -142,7 +134,7 @@
 |Material||||
 |Spatial||||
 
-**Justification**
+**Justification**:
 
 **Output Unit->Mechanism Unit(Data):** Storing Unit receives the signal from the Mechanism Unit after the bending process due to which IR sensor senses the final bent wire and indicates the user by glowing a LED light.
 
