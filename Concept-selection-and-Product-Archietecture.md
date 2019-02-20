@@ -144,7 +144,6 @@
 **Output Unit->Mechanism Unit(Material):** Storing Unit receives the final bent wire from the Mechanism Unit and dispenses it in a storage box.
 
 
-....
 
 
 
