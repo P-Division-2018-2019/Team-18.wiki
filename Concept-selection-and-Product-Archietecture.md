@@ -37,9 +37,9 @@
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
 |1.|Multiple-shapes|9||
-|  |Portable|14||
-|  |Solo-wire bending|0||
-|  |Multi-diameter|0||
+|  |Portable|14|The machine is more portable as compared to the datum|
+|  |Solo-wire bending|0|Both are solo-wire bending machines|
+|  |Multi-diameter|0|In both the machines we can insert multi-diameter wores|
 |2.|Multiple-shapes|9||
 |  |Portable|0||
 |  |Solo-wire bending|0|||
