@@ -110,7 +110,8 @@
 |Material||||
 |Spatial||||
 
-**Justification**
+**Justification**:
+       **Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
 
 
@@ -125,7 +126,11 @@
 |Spatial||||
 
 **Justification**
+**Mechanism Unit->Input Unit(Data):** Mechanism Unit takes the command from the Input Unit to initiate the bending process by taking a desired shape as input from the user.
 
+**Mechanism Unit->Storing Unit(Data):**Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
+
+**Mechanism Unit->Storing Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispense the wire in a storage box.
 
 
 **3.**
@@ -139,7 +144,10 @@
 
 **Justification**
 
+**Storing Unit->Mechanism Unit(Data):** Storing Unit receives the signal from the Mechanism Unit after the bending process due to which IR sensor senses the final bent wire and indicates the user by glowing a LED light.
 
+
+**Storing Unit->Mechanism Unit(Material):** Storing Unit receives the final bent wire from the Mechanism Unit and dispenses it in a storage box.
 
 
 
