@@ -94,7 +94,7 @@
 
 
 ## Interactions between subsystems
-**1.**
+**1.** **INPUT UNIT**
 
 |||||
 |------||||
@@ -107,7 +107,7 @@
 
 **Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
-**2.**
+**2.** **MECHANISM UNIT**
 
 |||||
 |------||||
@@ -125,7 +125,7 @@
 **Mechanism Unit->Output Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispenses it in a storage box.
 
 
-**3.**
+**3.** **OUTPUT UNIT**
 
 |||||
 |------||||
