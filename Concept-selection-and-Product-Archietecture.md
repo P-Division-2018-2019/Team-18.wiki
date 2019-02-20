@@ -90,10 +90,13 @@
 
 
 
-### Subsytems identified
-  .
-  .
-  .
+### Subsytems identified:
+
+   **1.Input unit**
+
+   **2.Mechanism unit**
+
+   **3.Storing unit**
 
 
 
