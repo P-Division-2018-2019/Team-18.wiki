@@ -36,11 +36,11 @@
 
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
-|1.|Multiple-shapes|9||
+|1.|Multiple-shapes|9|As compared to datum it can bend the wire in multiple shapes(we use gair system )|
 |  |Portable|14|The machine is more portable as compared to the datum|
 |  |Solo-wire bending|0|Both are solo-wire bending machines|
 |  |Multi-diameter|0|In both the machines we can insert multi-diameter wores|
-|2.|Multiple-shapes|9||
+|2.|Multiple-shapes|9|We used co_____ bender,it bend in bend it any shape.|
 |  |Portable|0||
 |  |Solo-wire bending|0|||
 |  |Multi-diameter|-4||
