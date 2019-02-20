@@ -50,7 +50,7 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
 |1.|User-input|IR Remote|Buttons|Voice recognition|Bluetooth|
-|2.|Holding|Cargo bar holder|Grasper|Vice|Wooden plank|
+|2.|Holding|Cargo bar holder|Clamp|Vice|Wooden plank|
 |3.|Feeding|Stepper motor|Conveyor belt drive|Rollers||
 |4.|Bending|Solenoid pin|Gear system|Pneumatic bender|Conduit Bender|
 |5.|Sensing|IR sensor|Laser|Position sensor||
