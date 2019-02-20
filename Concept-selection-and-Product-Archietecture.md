@@ -130,7 +130,7 @@
 
 **Mechanism Unit->Storing Unit(Data):** Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
 
-**Mechanism Unit->Storing Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispense the wire in a storage box.
+**Mechanism Unit->Storing Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispenses it in a storage box.
 
 
 **3.**
