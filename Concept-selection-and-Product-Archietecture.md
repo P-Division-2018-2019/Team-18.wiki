@@ -94,27 +94,29 @@
 
 
 ## Interactions between subsystems
-**1.** **INPUT UNIT**
+**Sub system 1.** **INPUT UNIT**
 
-|||||
-|------||||
-|Energy||||
-|Data||||
-|Material||||
-|Spatial||||
+|-|Sub System 2|Sub System 3|
+|-|------------|------------|
+|Energy interaction|No|No|
+|Data interaction|Yes|No|
+|Material interaction|No|No|
+|Spatial interaction|Yes|No|
 
 **Justification**:
 
 **Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
-**2.** **MECHANISM UNIT**
+**Sub system 2.** **MECHANISM UNIT**
 
-|||||
-|------||||
-|Energy||||
-|Data||||
-|Material||||
-|Spatial||||
+
+|-|Sub System 1|Sub System 3|
+|-|------------|------------|
+|Energy interaction|No|No|
+|Data interaction|Yes|Yes|
+|Material interaction|No|Yes|
+|Spatial interaction|Yes|No|
+
 
 **Justification**:
 
@@ -125,14 +127,15 @@
 **Mechanism Unit->Output Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispenses it in a storage box.
 
 
-**3.** **OUTPUT UNIT**
+**Sub system 3.** **OUTPUT UNIT**
 
-|||||
-|------||||
-|Energy||||
-|Data||||
-|Material||||
-|Spatial||||
+
+|-|Sub System 1|Sub System 2|
+|-|------------|------------|
+|Energy interaction|No|No|
+|Data interaction|No|Yes|
+|Material interaction|No|Yes|
+|Spatial interaction|No|No|
 
 **Justification**:
 
