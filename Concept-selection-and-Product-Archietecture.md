@@ -117,7 +117,6 @@
 |Material interaction|No|Yes|
 |Spatial interaction|Yes|No|
 
-
 **Justification**:
 
 **Mechanism Unit->Input Unit(Data):** Mechanism Unit takes the command from the Input Unit to initiate the bending process by taking a desired shape as input from the user.
@@ -145,7 +144,7 @@
 **Output Unit->Mechanism Unit(Material):** Storing Unit receives the final bent wire from the Mechanism Unit and dispenses it in a storage box.
 
 
-
+....
 
 
 
