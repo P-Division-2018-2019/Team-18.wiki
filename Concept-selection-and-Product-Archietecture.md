@@ -36,11 +36,11 @@
 
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
-|1.|Multiple-shapes|9|As compared to datum it can bend the wire in multiple shapes(we use gair system )|
+|1.|Multiple-shapes|9|As compared to Design 3 can bend the wire in multiple shapes(we use gear system )|
 |  |Portable|14|The machine is more portable as compared to the datum|
 |  |Solo-wire bending|0|Both are solo-wire bending machines|
-|  |Multi-diameter|0|In both the machines we can insert multi-diameter wores|
-|2.|Multiple-shapes|9|We used co_____ bender,it bend in bend it any shape.|
+|  |Multi-diameter|0|In both the designs we can insert multi-diameter wires|
+|2.|Multiple-shapes|9|As we use conduit bender,it can bend the wire in multiple shapes as compared to Design 3.|
 |  |Portable|0|Datum and this machine of same size|
 |  |Solo-wire bending|0|Both bend a only wire at a time|
 |  |Multi-diameter|-4|As compared to this datum can bend wires of multi-diameters |
@@ -48,7 +48,7 @@
 |  |Portable|Datum||
 |  |Solo-wire bending|Datum||
 |  |Multi-diameter|Datum||
-|4.|Multiple-shapes|0|Both bend wires into maltiple shapes|
+|4.|Multiple-shapes|0|Both designs can bend the wire into multiple shapes|
 |  |Portable|-7|Size of this design is more compared to datum|
 |  |Solo-wire bending|0|Datum and this are solo wire bending machines|
 |  |Multi-diameter|4|This machine can bend wore of multi-diameters compared to datum |
