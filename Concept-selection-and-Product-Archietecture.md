@@ -20,13 +20,13 @@
 
 |SL.NO|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |-----|----------|---------|-------------|-------------|-------------|-------------|
-|1.|Multiple-shapes|9|+|+|Datum|0|
-|2.|Portable|7|++|0|Datum|-|
+|1.|Multiple-shapes|9|+|+|Datum|+|
+|2.|Portable|7|+|-|Datum|--|
 |3.|Solo-wire bending|6|0|0|Datum|0|
-|4.|Multi-diameter|4|0|-|Datum|+|
-|5.|+ Score||23|9|Datum|4|					
-|6.|- Score||0|4|Datum|7|					
-|7.|Total||23|5|Datum|-3|	
+|4.|Multi-diameter|4|+|+|Datum|0|
+|5.|+ Score||20|13|Datum|9|					
+|6.|- Score||0|7|Datum|14|					
+|7.|Total||20|6|Datum|-5|	
 				
 **The best concept selected is: Design 1**
 
@@ -36,11 +36,11 @@
 
 |Design.No|Objectives|Score Given|Justification|
 |---------|----------|-----------|-------------|
-|1.|Multiple-shapes|9|As compared to Design 3 can bend the wire in multiple shapes(we use gear system )|
-|  |Portable|14|The machine is more portable as compared to the datum|
-|  |Solo-wire bending|0|Both are solo-wire bending machines|
+|1.|Multiple-shapes|9|As compared to Design 3,it can bend the wire in multiple shapes|
+|  |Portable|14|The machine is more portable as compared to the design 3|
+|  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
 |  |Multi-diameter|0|In both the designs we can insert multi-diameter wires|
-|2.|Multiple-shapes|9|As we use conduit bender,it can bend the wire in multiple shapes as compared to Design 3.|
+|2.|Multiple-shapes|9|Conduit bender can bend the wire in multiple shapes as compared to Design 3|
 |  |Portable|0|Datum and this machine of same size|
 |  |Solo-wire bending|0|Both bend a only wire at a time|
 |  |Multi-diameter|-4|As compared to this datum can bend wires of multi-diameters |
@@ -48,7 +48,7 @@
 |  |Portable|Datum||
 |  |Solo-wire bending|Datum||
 |  |Multi-diameter|Datum||
-|4.|Multiple-shapes|0|Both designs can bend the wire into multiple shapes|
+|4.|Multiple-shapes|0|Solenoid pin can bend the wire into multiple shapes as compared to design 3|
 |  |Portable|-7|Size of this design is more compared to datum|
 |  |Solo-wire bending|0|Datum and this are solo wire bending machines|
 |  |Multi-diameter|4|This machine can bend wore of multi-diameters compared to datum |
