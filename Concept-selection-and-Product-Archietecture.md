@@ -128,7 +128,7 @@
 **Justification**
 **Mechanism Unit->Input Unit(Data):** Mechanism Unit takes the command from the Input Unit to initiate the bending process by taking a desired shape as input from the user.
 
-**Mechanism Unit->Storing Unit(Data):**Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
+**Mechanism Unit->Storing Unit(Data):** Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
 
 **Mechanism Unit->Storing Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispense the wire in a storage box.
 
