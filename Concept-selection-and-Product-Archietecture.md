@@ -41,17 +41,17 @@
 |  |Solo-wire bending|0|Both are solo-wire bending machines|
 |  |Multi-diameter|0|In both the machines we can insert multi-diameter wores|
 |2.|Multiple-shapes|9|We used co_____ bender,it bend in bend it any shape.|
-|  |Portable|0||
-|  |Solo-wire bending|0|||
-|  |Multi-diameter|-4||
+|  |Portable|0|Datum and this machine of same size|
+|  |Solo-wire bending|0|Both bend a only wire at a time|
+|  |Multi-diameter|-4|As compared to this datum can bend wires of multi-diameters |
 |3.|Multiple-shapes|Datum||
 |  |Portable|Datum||
 |  |Solo-wire bending|Datum||
 |  |Multi-diameter|Datum||
-|4.|Multiple-shapes|0||
-|  |Portable|-7||
-|  |Solo-wire bending|0||
-|  |Multi-diameter|4||
+|4.|Multiple-shapes|0|Both bend wires into maltiple shapes|
+|  |Portable|-7|Size of this design is more compared to datum|
+|  |Solo-wire bending|0|Datum and this are solo wire bending machines|
+|  |Multi-diameter|4|This machine can bend wore of multi-diameters compared to datum |
 	
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.So,design-1 is selected	
