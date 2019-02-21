@@ -41,17 +41,17 @@
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
 |  |Multi-diameter|4|In both the designs we can insert multi-diameter wires|
 |2.|Multiple-shapes|9|Conduit bender can bend the wire in multiple shapes as we can set the desired angles|
-|  |Portable|-7|it consist of a hard circular solid table and also conveyor belt are used , so it is unable to carry|
-|  |Solo-wire bending|0|Both bend a only wire at a time|
-|  |Multi-diameter|0|As compared to this datum can bend wires of multi-diameters |
+|  |Portable|-7|It consist of a hard circular solid table and also conveyor belt are used , so it is difficult to carry|
+|  |Solo-wire bending|0|Both bend only one wire at a time|
+|  |Multi-diameter|0|As compared to this datum,it can bend wires of multi-diameters |
 |3.|Multiple-shapes|Datum||
 |  |Portable|Datum||
 |  |Solo-wire bending|Datum||
 |  |Multi-diameter|Datum||
 |4.|Multiple-shapes|9|Solenoid pin can bend the wire into multiple shapes as compared to design 3|
 |  |Portable|-14|Size of this design is more compared to datum|
-|  |Solo-wire bending|0|Datum and this are solo wire bending machines|
-|  |Multi-diameter|0|This machine can bend wore of multi-diameters compared to datum |
+|  |Solo-wire bending|0|Both the prototype are solo wire bending machines|
+|  |Multi-diameter|0|This machine can bend wires of multi-diameters compared to datum |
 	
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.So,design-1 is selected	
