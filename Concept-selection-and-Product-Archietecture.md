@@ -39,10 +39,10 @@
 |1.|Multiple-shapes|9|It can bend the wire in multiple shapes as gear system can bend it in desired 3 shapes given by the user|
 |  |Portable|7|The machine is more portable compared to the design 3, as conveyor belt is not used|
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
-|  |Multi-diameter|4|Design 1 can |
+|  |Multi-diameter|4|Design 1 can bend the wire of diameters in the range of 2mm - 5mm |
 |2.|Multiple-shapes|9|Conduit bender can bend the wire in multiple shapes as we can set the desired angles|
 |  |Portable|-7|It consist of a hard circular solid table and also conveyor belt are used , so it is difficult to carry|
-|  |Solo-wire bending|0|Both bend only one wire at a time|
+|  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
 |  |Multi-diameter|0|As compared to this datum,it can bend wires of multi-diameters |
 |3.|Multiple-shapes|Datum||
 |  |Portable|Datum||
@@ -50,7 +50,7 @@
 |  |Multi-diameter|Datum||
 |4.|Multiple-shapes|9|Solenoid pin can bend the wire into multiple shapes as compared to design 3|
 |  |Portable|-14|Size of this design is more compared to datum|
-|  |Solo-wire bending|0|Both the prototype are solo wire bending machines|
+|  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
 |  |Multi-diameter|0|This machine can bend wires of multi-diameters compared to datum |
 	
 ## Selection of design
@@ -91,9 +91,7 @@
 
    **3.Output unit**
 
-### Component hierarchy
 
-![](https://user-images.githubusercontent.com/46956477/53155417-076dde80-35e3-11e9-99c9-0ec891c12af8.jpg)
 
 ## Interactions between subsystems
 **Sub system 1** : **INPUT UNIT**
@@ -144,7 +142,6 @@
 
 
 **Output Unit->Mechanism Unit(Material):** Storing Unit receives the final bent wire from the Mechanism Unit and dispenses it in a storage box.
-
 
 
 
