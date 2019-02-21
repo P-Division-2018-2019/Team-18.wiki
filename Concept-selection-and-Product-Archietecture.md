@@ -58,7 +58,6 @@
 		
 ![](https://user-images.githubusercontent.com/46956493/53066512-365a5680-34f6-11e9-8746-7aef3af66231.jpg)
 
-## Function Tree:
 
 
 
@@ -72,9 +71,10 @@
 
 
 
-## Clustering of the systems
 
+## Clustering of the systems :
 
+![](https://user-images.githubusercontent.com/46956477/53154286-71d14f80-35e0-11e9-8880-1da3b6d75b3b.jpg)
 
 
 
