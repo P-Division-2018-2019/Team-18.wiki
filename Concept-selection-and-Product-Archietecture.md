@@ -43,13 +43,13 @@
 |2.|Multiple-shapes|9|Conduit bender can bend the wire in multiple shapes as we can set the desired angles|
 |  |Portable|-7|It consist of a hard circular solid table and also conveyor belt are used , so it is difficult to carry|
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
-|  |Multi-diameter|0|As compared to this datum,it can bend wires of multi-diameters |
+|  |Multi-diameter|0|There is no arrangement to set the size of wire to be bent in both the designs.|
 |3.|Multiple-shapes|Datum||
 |  |Portable|Datum||
 |  |Solo-wire bending|Datum||
 |  |Multi-diameter|Datum||
 |4.|Multiple-shapes|9|Solenoid pin can bend the wire into multiple shapes as compared to design 3|
-|  |Portable|-14|Size of this design is more compared to datum|
+|  |Portable|-14|Size of this design is more and heavy components are used compared to Design 3|
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
 |  |Multi-diameter|0|This machine can bend wires of multi-diameters compared to datum |
 	
