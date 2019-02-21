@@ -51,7 +51,7 @@
 |4.|Multiple-shapes|9|Solenoid pin can bend the wire into multiple shapes as compared to design 3|
 |  |Portable|-14|Size of this design is more and heavy components are used compared to Design 3|
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
-|  |Multi-diameter|0|This machine can bend wires of multi-diameters compared to datum |
+|  |Multi-diameter|0|both the designs dont have any arrangement to set the size of wire  |
 	
 ## Selection of design
 ### According to the PUGH chart,design 1 scores the highest and is the best among the four designs.So,design-1 is selected	
