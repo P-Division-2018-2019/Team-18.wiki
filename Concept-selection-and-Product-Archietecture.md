@@ -91,7 +91,9 @@
 
    **3.Output unit**
 
+### Component hierarchy
 
+![](https://user-images.githubusercontent.com/46956477/53155417-076dde80-35e3-11e9-99c9-0ec891c12af8.jpg)
 
 ## Interactions between subsystems
 **Sub system 1** : **INPUT UNIT**
