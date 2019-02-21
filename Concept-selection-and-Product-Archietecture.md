@@ -39,7 +39,7 @@
 |1.|Multiple-shapes|9|It can bend the wire in multiple shapes as gear system can bend it in desired 3 shapes given by the user|
 |  |Portable|7|The machine is more portable compared to the design 3, as conveyor belt is not used|
 |  |Solo-wire bending|0|Both the design takes a single wire to bend at a time|
-|  |Multi-diameter|4|In both the designs we can insert multi-diameter wires|
+|  |Multi-diameter|4|Design 1 can |
 |2.|Multiple-shapes|9|Conduit bender can bend the wire in multiple shapes as we can set the desired angles|
 |  |Portable|-7|It consist of a hard circular solid table and also conveyor belt are used , so it is difficult to carry|
 |  |Solo-wire bending|0|Both bend only one wire at a time|
