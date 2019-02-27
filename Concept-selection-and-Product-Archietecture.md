@@ -99,7 +99,7 @@
 |-|------------|
 |Energy interaction|No|
 |Data interaction|Yes|
-|Material interaction|No|
+|Material interaction|Yes|
 |Spatial interaction|Yes|
 
 **Justification**:
@@ -113,7 +113,7 @@
 |-|------------|
 |Energy interaction|No|
 |Data interaction|Yes|
-|Material interaction|No|
+|Material interaction|Yes|
 |Spatial interaction|Yes|
 
 **Justification**:
