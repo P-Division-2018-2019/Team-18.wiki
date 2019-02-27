@@ -85,37 +85,36 @@
 
 ### Subsytems identified:
 
-   **1.Input unit**
+   **1.Feeding unit**
 
-   **2.Mechanism unit**
+   **2.Bending unit**
 
-   **3.Output unit**
 
 
 
 ## Interactions between subsystems
-**Sub system 1** : **INPUT UNIT**
+**Sub system 1** : **FEEDING UNIT**
 
-|-|Sub System 2|Sub System 3|
-|-|------------|------------|
-|Energy interaction|No|No|
-|Data interaction|Yes|No|
-|Material interaction|No|No|
-|Spatial interaction|Yes|No|
+|-|Bending Unit|
+|-|------------|
+|Energy interaction|No|
+|Data interaction|Yes|
+|Material interaction|No|
+|Spatial interaction|Yes|
 
 **Justification**:
 
 **Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
 
-**Sub system 2** : **MECHANISM UNIT**
+**Sub system 2** : **BENDING UNIT**
 
 
-|-|Sub System 1|Sub System 3|
-|-|------------|------------|
-|Energy interaction|No|No|
-|Data interaction|Yes|Yes|
-|Material interaction|No|Yes|
-|Spatial interaction|Yes|No|
+|-|Feeding Unit|
+|-|------------|
+|Energy interaction|No|
+|Data interaction|Yes|
+|Material interaction|No|
+|Spatial interaction|Yes|
 
 **Justification**:
 
@@ -126,22 +125,7 @@
 **Mechanism Unit->Output Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispenses it in a storage box.
 
 
-**Sub system 3**  **OUTPUT UNIT**
 
-
-|-|Sub System 1|Sub System 2|
-|-|------------|------------|
-|Energy interaction|No|No|
-|Data interaction|No|Yes|
-|Material interaction|No|Yes|
-|Spatial interaction|No|No|
-
-**Justification**:
-
-**Output Unit->Mechanism Unit(Data):** Storing Unit receives the signal from the Mechanism Unit after the bending process due to which IR sensor senses the final bent wire and indicates the user by glowing a LED light.
-
-
-**Output Unit->Mechanism Unit(Material):** Storing Unit receives the final bent wire from the Mechanism Unit and dispenses it in a storage box.
 
 
 
