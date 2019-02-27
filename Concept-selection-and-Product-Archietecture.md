@@ -104,7 +104,7 @@
 
 **Justification**:
 
-**Input Unit->Mechanism Unit(Data):** Input Unit sends a signal to Mechanism Unit to initiate the bending process by taking a desired shape as input from the user.
+**Feeding Unit->Bending Unit(Data):**Feeding Unit sends a signal to Bending Unit to 
 
 **Sub system 2** : **BENDING UNIT**
 
