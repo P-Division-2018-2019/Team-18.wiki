@@ -74,7 +74,7 @@
 
 ## Clustering of the systems :
 
-![](https://user-images.githubusercontent.com/46956477/53154286-71d14f80-35e0-11e9-8880-1da3b6d75b3b.jpg)
+![](https://user-images.githubusercontent.com/46956477/54126798-637f9200-442e-11e9-93dd-0280717d2cc9.jpg)
 
 
 
