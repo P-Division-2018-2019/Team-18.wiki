@@ -78,7 +78,9 @@
 
 
 
-## Component hierarchy
+## Component hierarchy : 
+
+![](https://user-images.githubusercontent.com/46956477/54343086-04a35e00-4664-11e9-8b0f-fc28f864d6d3.png)
 
 
 
