@@ -18,7 +18,7 @@
 
 
 
-## Image of 3D model of **Bending Unit**
+## Image of 3D model of **Bending Unit**:
 
 
 ## Flow chart of **Bending Unit**:
