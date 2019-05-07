@@ -66,7 +66,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |2.| Do u want the machine to be portable?|
 |Ans| Yes, we need it to be portable.|
 |3.|How many shapes do u want that prototype to bend the wires?|
-|Ans|The prototype could be able to  bend the wires into 3 shapes {square(24 cm),rectangle(8*4 cm*cm),triangle(24 cm).|
+|Ans|The prototype could be able to  bend the wires into 2 shapes {square(24 cm),rectangle(8*4 cm*cm)}.|
 |4|Do you want the machine to bend multiwires at a time?|
 |Ans|No, it should be able to bend one wire at a time in a seriel manner.|
 |5.| Do you want it to bend the wire in multiple angles?|
@@ -131,7 +131,7 @@ Step 1 : Prepare a list of design objectives
 
  3.A solo wire bending machine.
 
- 4.It should bend the wires of multi diameters(1-3mm).
+ 4.It should bend the wires of multi diameters(1-1.5mm).
 
 ##  Problem definition version 1.1
 
@@ -141,8 +141,7 @@ Step 1 : Prepare a list of design objectives
 
  1. The cost of the prototype should not exceed Rs.4000.
 
- 2. No. of shapes to be bent - 3 [triangle  ( 24 cm)____ 
-                                      rectangle (8#4 cm*cm)____
+ 2. No. of shapes to be bent - 2 [    rectangle (8#4 cm*cm)____
                                       square     (24 cm)]
 
  3. The machine should bend only one wire at a time.
@@ -172,7 +171,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the 3 desired [triangle(24 cm)___square(24 cm)___rectangle(8#4 cm#cm)] shapes and it has to take only one wire at a time to bend also it should have a capacity of bending the wires of diameters in the range of (1mm to 1.5mm).It should take the input from the user by a button and should indicate by sound after the completion of process using a buzzer.The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
+ "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the 2 desired [square(24 cm)___rectangle(8#4 cm#cm)] shapes and it has to take only one wire at a time to bend also it should have a capacity of bending the wires of diameters in the range of (1mm to 1.5mm).The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
 
 
 
