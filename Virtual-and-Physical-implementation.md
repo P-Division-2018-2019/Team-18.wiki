@@ -3,8 +3,6 @@
 
 ![](https://user-images.githubusercontent.com/46934211/57300557-071da500-7062-11e9-82e9-e2fcf7c340a6.jpg)
 
-## Flow chart of **Feeding Unit**:
-
 ## Circuit Diagram:
 ![](https://user-images.githubusercontent.com/46934211/57298478-41387800-705d-11e9-8af3-af1a7c530652.png)
 
@@ -29,7 +27,6 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 ## Image of 3D model of **Bending Unit**:
 ![](https://user-images.githubusercontent.com/46934211/57298991-7abdb300-705e-11e9-9b07-893bd3953a67.jpg)
 
-## Flow chart of **Bending Unit**:
 
 ## Circuit Diagram:
 ![](https://user-images.githubusercontent.com/46934211/57298477-409fe180-705d-11e9-8a97-9b7619dd7e6a.png)
