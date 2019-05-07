@@ -26,7 +26,7 @@ Bar bender machine can bend coiled rebar into different forms, for example, five
 |2.|3-d printed parts like gears and clamps|LM7805 motor driver|
 |3.|copper tube|capacitors|
 |4.|Bearings|Nema17(stepper motor)|
-|5.|Nuts and bolts|Nema23(stepper motor)|
+|5.|Nuts and bolts|Nema17(stepper motor)|
 
 Features of BAR BENDING MACHINE
 
@@ -77,7 +77,7 @@ Link: https://youtu.be/HPQbKTJPsU4
 |1.|What should be the size of the prototype.?|
 |Ans| The size should not exceed (1m  1m  1m).|
 |2.| What should be the thickness of the wire u wanted it to be bent.?|
-|Ans| Minimum - 2mm , Maximum-5mm.| 
+|Ans| Minimum - 1mm , Maximum-1.5mm.| 
 |3.|Which kind of power source is used for the process?|
 |Ans|Alternating current could be used as a power source.|
 |4.|What is your budget for the prototype?|
