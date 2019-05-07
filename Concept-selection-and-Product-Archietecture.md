@@ -105,13 +105,14 @@
 |Energy interaction|No|
 |Data interaction|Yes|
 |Material interaction|Yes|
-|Spatial interaction|Yes|
+|Spatial interaction|No|
 
 **Justification**:
 
-**Feeding Unit->Bending Unit(Data):**Feeding Unit sends a signal to Bending Unit so that after some delay during which the wire is being fed by the rollers, the steppar motor runs and the wire is been bent after regular intervals of further  delay.
+**Feeding Unit->Bending Unit(Data):**Feeding Unit sends a signal to Bending Unit so that after some delay during which the wire is being fed by the rollers , the stepper motor runs and the wire is been bent after regular intervals of further  delay.
 
-**Feeding Unit->Bending Unit(material):** Feeding unit is 
+**Feeding Unit->Bending Unit(material):** Feeding unit is attatched to the Bending unit by means of L clamp.
+
 
 **Sub system 2** : **BENDING UNIT**
 
@@ -121,15 +122,15 @@
 |Energy interaction|No|
 |Data interaction|Yes|
 |Material interaction|Yes|
-|Spatial interaction|Yes|
+|Spatial interaction|No|
 
 **Justification**:
 
-**Mechanism Unit->Input Unit(Data):** Mechanism Unit takes the command from the Input Unit to initiate the bending process by taking a desired shape as input from the user.
+**Bending Unit->Feeding Unit(Data):** Bending Unit takes the command from the Feeding Unit to initiate the bending process by taking a desired shape as input from the user.
 
-**Mechanism Unit->Output Unit(Data):** Mechanism Unit sends a signal as soon as the wire is bent in desired shape, so that the IR sensor detects the final product and hence LED light is glown to indicate the completion of the process. 
 
-**Mechanism Unit->Output Unit(Material):** Mechanism Unit sends the bent wire to the Storing Unit where it dispenses it in a storage box.
+
+**Bending Unit->Feeding Unit(Material):** Feeding Unit sends the bent wire to the Feeding Unit where it dispenses it in a storage box.
 
 
 
