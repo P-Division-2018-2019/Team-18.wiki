@@ -109,7 +109,7 @@
 
 **Justification**:
 
-**Feeding Unit->Bending Unit(Data):**Feeding Unit sends a signal to Bending Unit so that after some delay during which the wire is being fed by the rollers , the stepper motor runs and the wire is been bent after regular intervals of further  delay.
+**Feeding Unit->Bending Unit(Data):** Feeding Unit sends a signal to Bending Unit so that after some delay during which the wire is being fed by the rollers , the stepper motor runs and the wire is been bent after regular intervals of further  delay.
 
 **Feeding Unit->Bending Unit(material):** Feeding unit is attatched to the Bending unit by means of L clamp.
 
