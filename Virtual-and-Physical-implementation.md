@@ -6,7 +6,7 @@
 ## Flow chart of **Feeding Unit**:
 
 ## Circuit Diagram:
-![](https://user-images.githubusercontent.com/46934211/57298478-41387800-705d-11e9-8af3-af1a7c530652.png
+![](https://user-images.githubusercontent.com/46934211/57298478-41387800-705d-11e9-8af3-af1a7c530652.png)
 
 ## Bill of Materials:
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
@@ -27,12 +27,12 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 
 ## Image of 3D model of **Bending Unit**:
-https://user-images.githubusercontent.com/46934211/57298991-7abdb300-705e-11e9-9b07-893bd3953a67.jpg
+![](https://user-images.githubusercontent.com/46934211/57298991-7abdb300-705e-11e9-9b07-893bd3953a67.jpg)
 
 ## Flow chart of **Bending Unit**:
 
 ## Circuit Diagram:
-https://user-images.githubusercontent.com/46934211/57298477-409fe180-705d-11e9-8a97-9b7619dd7e6a.png
+![](https://user-images.githubusercontent.com/46934211/57298477-409fe180-705d-11e9-8a97-9b7619dd7e6a.png)
 
 ## Bill of Materials:
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
@@ -54,11 +54,11 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 # Virtual Integration
 
 ## Image of assembly of entire system:
-https://user-images.githubusercontent.com/46934211/57298965-6e395a80-705e-11e9-9dc8-8eb2187aebe4.jpg
+![](https://user-images.githubusercontent.com/46934211/57298965-6e395a80-705e-11e9-9dc8-8eb2187aebe4.jpg)
 ## Flow chart of entire system:
 
 ## Circuit diagram:
-https://user-images.githubusercontent.com/46934211/57298457-37167980-705d-11e9-8a61-113acd643f0a.png
+![](https://user-images.githubusercontent.com/46934211/57298457-37167980-705d-11e9-8a61-113acd643f0a.png)
 ## Bill of materials:
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
 -|-|-|-|-
