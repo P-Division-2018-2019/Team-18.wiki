@@ -9,7 +9,15 @@
 
 
 ## Bill of Materials:
-
+Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
+-|-|-|-|-
+  1    |      Rollers |                  Wood and metal|            40mm    |                       2
+  2     |     DC motor  |            Metal and copper  |        60 rpm      |                     2
+  3     |     Dummy Shaft |      Wood and metal  |                                                 2
+  4     |    Acrylic sheet |          Acrylic sheets |             10mm*5cm*3cm |                  2 
+   5     |    acrylic sheet |      acrylic sheets     |               5mm*5cm*3cm|                 1
+  6     |     L clamp   |                Metal   |                       1/2*3  |                    1       
+  7    |     Tape recorder belt  |  Rubber      |        Size -10               |             2
 
 
 
@@ -27,34 +35,6 @@
 
 
 ## Bill of Materials:
-
-
-
-
-# Virtual Integration
-
-## Image of assembly of entire system:
-
-## Flow chart of entire system:
-
-## Circuit diagram:
-
-## Bill of materials:
-# 1.Virtual implementation 
-### Image of 3D model of sub system 1
-
-# SPRINT 1
-Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
--|-|-|-|-
-  1    |      Rollers |                  Wood and metal|            40mm    |                       2
-  2     |     DC motor  |            Metal and copper  |        60 rpm      |                     2
-  3     |     Dummy Shaft |      Wood and metal  |                                                 2
-  4     |    Acrylic sheet |          Acrylic sheets |             10mm*5cm*3cm |                  2 
-   5     |    acrylic sheet |      acrylic sheets     |               5mm*5cm*3cm|                 1
-  6     |     L clamp   |                Metal   |                       1/2*3  |                    1       
-  7    |     Tape recorder belt  |  Rubber      |        Size -10               |             2
-
-# SPRINT 2
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
 -|-|-|-|-
 1|Arduino Board   | Consist of microcontroller and digital and logical pins| Arduino MEGA | 1
@@ -71,8 +51,15 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 
 
-# BOM
+# Virtual Integration
 
+## Image of assembly of entire system:
+
+## Flow chart of entire system:
+
+## Circuit diagram:
+
+## Bill of materials:
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
 -|-|-|-|-
   1 |      Rollers |                  Wood and metal|            40mm    |                      2
@@ -92,8 +79,6 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 14 |M3 Bolt        |  Metal   |10mm           |4
 15 |M4 Bolt        | Metal    |40mm          |4
 16     |Nails          |Metals    |7inch          |2
-
-
 
 
 # **Sprint 1** Building phase:
