@@ -6,7 +6,7 @@
 ## Flow chart of **Feeding Unit**:
 
 ## Circuit Diagram:
-https://user-images.githubusercontent.com/46934211/57298478-41387800-705d-11e9-8af3-af1a7c530652.png
+![](https://user-images.githubusercontent.com/46934211/57298478-41387800-705d-11e9-8af3-af1a7c530652.png
 
 ## Bill of Materials:
 Sl.No|Part Name |           Material with which part is made  |  Description           |   Quantity
