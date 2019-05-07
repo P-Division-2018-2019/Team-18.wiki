@@ -80,7 +80,7 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 # **Sprint 1** Building phase:
 
-## Subsystem name:
+## Subsystem name: **Feeding Unit**
 
 ## Fabrication plan:
 
@@ -96,7 +96,7 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 # **Sprint 2** Building phase:
 
-## Subsystem name:
+## Subsystem name: **Bending unit**
 
 ## Fabrication plan:
 
