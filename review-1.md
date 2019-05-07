@@ -141,8 +141,8 @@ Step 1 : Prepare a list of design objectives
 
  1. The cost of the prototype should not exceed Rs.4000.
 
- 2. No. of shapes to be bent - 2 [    rectangle (8#4 cm*cm)____
-                                      square     (24 cm)]
+ 2. No. of shapes to be bent - 2 [    rectangle (l=15;b=5 cm*cm)____
+                                      square     (10 cm)]
 
  3. The machine should bend only one wire at a time.
 
@@ -171,7 +171,7 @@ Step 1 : Prepare a list of design objectives
 
 ## Problem definition version 1.3
 
- "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the 2 desired [square(24 cm)___rectangle(8#4 cm#cm)] shapes and it has to take only one wire at a time to bend also it should have a capacity of bending the wires of diameters in the range of (1mm to 1.5mm).The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
+ "Design a portable bar bending machine which should be capable of straightening a wire and bending the wire into the 2 desired [square(10 cm)___rectangle(l=15 b=5 cm#cm)] shapes and it has to take only one wire at a time to bend also it should have a capacity of bending the wires of diameters in the range of (1mm to 1.5mm).The cost of the machine should not exceed Rs.4000/- and the prototype should be completed in 11 weeks".
 
 
 
