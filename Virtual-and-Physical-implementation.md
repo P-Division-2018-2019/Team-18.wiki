@@ -1,7 +1,7 @@
 # Virtual implementation 
 ## Image of 3D model of **Feeding Unit**:
 
-
+![](https://user-images.githubusercontent.com/46934211/57300557-071da500-7062-11e9-82e9-e2fcf7c340a6.jpg)
 
 ## Flow chart of **Feeding Unit**:
 
