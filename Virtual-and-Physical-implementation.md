@@ -89,24 +89,3 @@ The test plan is carried out to see if the whole process is working perfectly.
 ### Test results:
 
 The testing is carried out according to the test plan. The machine is able to bend the wire in 2 different shapes.( rectangle and square)
-
-
-
-
-
-## Functionality test report:
-
- Building phase:
-
-## Subsystem name: **Bending unit**
-
-## Fabrication plan:
-
-
-## Program:
-
-## Image of subsystem:
-
-# **Sprint 2** Testing phase:
-
-## Functionality test report:
