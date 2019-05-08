@@ -53,7 +53,6 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 ## Image of assembly of entire system:
 ![](https://user-images.githubusercontent.com/46934211/57298965-6e395a80-705e-11e9-9dc8-8eb2187aebe4.jpg)
-## Flow chart of entire system:
 
 ## Circuit diagram:
 ![](https://user-images.githubusercontent.com/46934211/57298457-37167980-705d-11e9-8a61-113acd643f0a.png)
