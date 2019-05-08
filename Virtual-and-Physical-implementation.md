@@ -78,12 +78,21 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 15 |M4 Bolt        | Metal    |40mm          |4
 16     |Nails          |Metals    |7inch          |2
 
+## Testing phase:
+### Test plan:
+
+The test plan is carried out to see if the whole process is working perfectly.
+
+### Fabricated system:
+
+
+### Test results:
+
+The testing is carried out according to the test plan. The machine is able to bend the wire in 2 different shapes.( rectangle and square)
 
 
 
 
-
-# **Sprint 1** Testing phase:
 
 ## Functionality test report:
 
@@ -93,7 +102,6 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 ## Fabrication plan:
 
-## Interaction details:
 
 ## Program:
 
