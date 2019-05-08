@@ -1,4 +1,4 @@
-# Virtual implementation 
+# Virtual implementation :
 # **Sprint 1** 
 ## Image of 3D model of **Feeding Unit**:
 
