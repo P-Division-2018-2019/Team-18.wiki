@@ -1,4 +1,5 @@
 # Virtual implementation 
+# **Sprint 1** 
 ## Image of 3D model of **Feeding Unit**:
 
 ![](https://user-images.githubusercontent.com/46934211/57300557-071da500-7062-11e9-82e9-e2fcf7c340a6.jpg)
@@ -22,7 +23,7 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 
 
 
-
+# **Sprint 2**
 
 ## Image of 3D model of **Bending Unit**:
 ![](https://user-images.githubusercontent.com/46934211/57298991-7abdb300-705e-11e9-9b07-893bd3953a67.jpg)
@@ -78,23 +79,15 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 16     |Nails          |Metals    |7inch          |2
 
 
-# **Sprint 1** Building phase:
 
-## Subsystem name: **Feeding Unit**
 
-## Fabrication plan:
 
-## Interaction details:
-
-## Program:
-
-## Image of subsystem:
 
 # **Sprint 1** Testing phase:
 
 ## Functionality test report:
 
-# **Sprint 2** Building phase:
+ Building phase:
 
 ## Subsystem name: **Bending unit**
 
