@@ -84,7 +84,7 @@ Sl.No|Part Name |           Material with which part is made  |  Description    
 The test plan is carried out to see if the whole process is working perfectly.
 
 ### Fabricated system:
-
+![](https://user-images.githubusercontent.com/46956493/57347869-7c2bd000-7171-11e9-8acc-5f5aec29e13e.jpg)
 
 
 ### Test results:
