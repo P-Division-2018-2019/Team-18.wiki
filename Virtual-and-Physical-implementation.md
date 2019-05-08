@@ -86,6 +86,7 @@ The test plan is carried out to see if the whole process is working perfectly.
 ### Fabricated system:
 
 
+
 ### Test results:
 
 The testing is carried out according to the test plan. The machine is able to bend the wire in 2 different shapes.( rectangle and square)
